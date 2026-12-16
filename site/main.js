@@ -1261,7 +1261,7 @@
     gsap.set(leftDoor, { xPercent: -100 });
     gsap.set(rightDoor, { xPercent: 100 });
     if (curtainTagline) gsap.set(curtainTagline, { y: 18, opacity: 0 });
-    if (toTopBtn) gsap.set(toTopBtn, { xPercent: -50, yPercent: -50, scale: 0, opacity: 0 });
+    if (toTopBtn) gsap.set(toTopBtn, { scale: 0, opacity: 0 });
 
     const closerTl = gsap.timeline({
       scrollTrigger: {
@@ -1272,11 +1272,11 @@
       },
     });
 
-    // Slide red curtains shut smoothly as closer fills viewport, locking cleanly at 100% bottom
+    // Slide curtains shut smoothly as closer fills viewport, locking cleanly at 100% bottom
     closerTl.to(leftDoor, { xPercent: 0, ease: "power2.inOut", duration: 0.85 }, 0);
     closerTl.to(rightDoor, { xPercent: 0, ease: "power2.inOut", duration: 0.85 }, 0);
 
-    // Fade in centered gold & cream tagline right as doors close together
+    // Fade in centered tagline right as doors close together
     if (curtainTagline) {
       closerTl.to(
         curtainTagline,
@@ -1289,7 +1289,7 @@
     if (toTopBtn) {
       closerTl.to(
         toTopBtn,
-        { xPercent: -50, yPercent: -50, scale: 1, opacity: 1, ease: "back.out(1.8)", duration: 0.35 },
+        { scale: 1, opacity: 1, ease: "back.out(1.8)", duration: 0.35 },
         0.65
       );
     }

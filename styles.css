@@ -3799,21 +3799,24 @@ footer.subpage-footer {
   }
   .curtain-logo-half {
     width: clamp(92px, 24vw, 130px) !important;
-    transform: translateY(-4.4rem) !important;
+    transform: translateY(clamp(-125px, -16vh, -95px)) !important;
   }
   .curtain-center-tagline {
-    top: 49% !important;
+    top: calc(50% - 42px) !important;
     width: 92% !important;
   }
   .curtain-quote .cq-top {
-    font-size: clamp(0.85rem, 3.5vw, 1.15rem) !important;
+    font-size: clamp(0.82rem, 3.4vw, 1.1rem) !important;
     letter-spacing: 0.18em !important;
   }
   .curtain-quote .cq-bot {
-    font-size: clamp(1.65rem, 7vw, 2.4rem) !important;
+    font-size: clamp(1.6rem, 6.8vw, 2.35rem) !important;
   }
   .to-top {
-    top: 78% !important;
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    margin-top: 1.25rem !important;
     width: 72px !important;
     height: 72px !important;
   }
