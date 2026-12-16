@@ -1,6 +1,7 @@
 # Temporary diagnostic & scratch scripts
 scratch/
 site/scratch/
+node_modules/
 
 # Large screen recording files
 *.mp4
