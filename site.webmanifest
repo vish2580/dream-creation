@@ -1,0 +1,23 @@
+{
+  "name": "Dream Creations",
+  "short_name": "Dream Creations",
+  "description": "Dream Creations — Turning Your Dreams Into Reality. Premier luxury wedding & event production across Siliguri, North Bengal & India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050403",
+  "theme_color": "#050403",
+  "icons": [
+    {
+      "src": "/logo/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo/logo-square-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
