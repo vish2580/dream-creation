@@ -62,7 +62,7 @@
 
     // Interactive element hover detection
     const interactives = document.querySelectorAll(
-      "a, button, .project-row, .award-card, .icard, .pf-strips img, .hero-collage img, .scroll-orb, .to-top, .faq-question, .filter-pill, .contact-pill, .social-tag, .nav-drawer a, summary"
+      "a, button, .project-row, .award-card, .icard, .pf-strips img, .hero-collage img, .hero-center-card, .scroll-orb, .to-top, .faq-question, .filter-pill, .contact-pill, .social-tag, .nav-drawer a, summary"
     );
     interactives.forEach((el) => {
       el.addEventListener("mouseenter", () => cursor.classList.add("is-hover"));
@@ -161,6 +161,7 @@
   const storiesRow = document.querySelector(".stories-row");
   const youRow = document.querySelector(".you-row");
   const stepRow = document.querySelector(".step-row");
+  const centerCard = document.querySelector(".hero-center-card");
   const stage = document.querySelector(".hero-stage");
 
   const isMobileHero = window.innerWidth <= 900;
@@ -210,6 +211,7 @@
     if (storiesRow) gsap.set(storiesRow, { y: 35, opacity: 0 });
     if (youRow) gsap.set(youRow, { y: 45, opacity: 0 });
     if (stepRow) gsap.set(stepRow, { y: 55, opacity: 0 });
+    if (centerCard) gsap.set(centerCard, { scale: 0.72, rotation: -4 });
     if (brand) gsap.set(brand, { y: -20, opacity: 0 });
     if (kicker) gsap.set(kicker, { opacity: 0 });
     if (mobileKicker) gsap.set(mobileKicker, { opacity: 0 });
@@ -296,6 +298,19 @@
       },
       heroCollageImgs.length ? "+=0.02" : 0
     );
+
+    if (centerCard) {
+      introTl.to(
+        centerCard,
+        {
+          scale: 1,
+          rotation: 0,
+          duration: 0.72,
+          ease: "back.out(1.6)",
+        },
+        heroCollageImgs.length ? "+=0.0" : 0.08
+      );
+    }
 
     introTl.to(
       [brand, kicker, mobileKicker, meta],
@@ -447,13 +462,32 @@
     }
   });
 
-  // Hero Mouse Movement & Velocity Stretchiness Animation (0:10 to 0:12 in video)
+  // Hero Mouse Movement, Stretchiness & Hover Zoom Animation
   function setupHeroMouseMovement() {
     const isMobile = window.innerWidth <= 900;
+    const collageWrap = document.querySelector(".hero-collage");
     const imgs = gsap.utils.toArray(
       isMobile ? ".hero-collage img.mobile-only" : ".hero-collage img.desktop-only"
     );
-    if (!imgs.length) return;
+    const interactiveTargets = [
+      ...imgs.map((el, i) => ({
+        el,
+        isCenter: false,
+        baseZ: 2 + i,
+        depthIndex: i,
+      })),
+      ...(centerCard
+        ? [
+            {
+              el: centerCard,
+              isCenter: true,
+              baseZ: 10,
+              depthIndex: -1,
+            },
+          ]
+        : []),
+    ];
+    if (!interactiveTargets.length) return;
 
     // Organic 3D parallax depth map
     const depths = [
@@ -468,18 +502,22 @@
       { x: 48, y: 32 },   // h9
       { x: 26, y: 44 },   // h10
     ];
+    const centerDepth = { x: 24, y: -18 };
 
-    const cardAnimators = imgs.map((img, i) => {
-      const d = depths[i % depths.length];
+    const cardAnimators = interactiveTargets.map((target) => {
+      const d = target.isCenter
+        ? centerDepth
+        : depths[target.depthIndex % depths.length];
       return {
-        img,
+        ...target,
         depth: d,
-        xTo: gsap.quickTo(img, "x", { duration: 0.6, ease: "power3.out" }),
-        yTo: gsap.quickTo(img, "y", { duration: 0.6, ease: "power3.out" }),
-        scaleXTo: gsap.quickTo(img, "scaleX", { duration: 0.35, ease: "power2.out" }),
-        scaleYTo: gsap.quickTo(img, "scaleY", { duration: 0.35, ease: "power2.out" }),
-        skewXTo: gsap.quickTo(img, "skewX", { duration: 0.45, ease: "power2.out" }),
-        skewYTo: gsap.quickTo(img, "skewY", { duration: 0.45, ease: "power2.out" }),
+        hovered: false,
+        xTo: gsap.quickTo(target.el, "x", { duration: 0.6, ease: "power3.out" }),
+        yTo: gsap.quickTo(target.el, "y", { duration: 0.6, ease: "power3.out" }),
+        scaleXTo: gsap.quickTo(target.el, "scaleX", { duration: 0.35, ease: "power2.out" }),
+        scaleYTo: gsap.quickTo(target.el, "scaleY", { duration: 0.35, ease: "power2.out" }),
+        skewXTo: gsap.quickTo(target.el, "skewX", { duration: 0.45, ease: "power2.out" }),
+        skewYTo: gsap.quickTo(target.el, "skewY", { duration: 0.45, ease: "power2.out" }),
       };
     });
 
@@ -508,6 +546,13 @@
       const skewY = Math.max(-6, Math.min(6, -vy * 0.08));
 
       cardAnimators.forEach((item) => {
+        if (item.hovered) {
+          // Keep hovered zoomed card steady and sharp under cursor
+          item.xTo(nx * item.depth.x * 0.25);
+          item.yTo(ny * item.depth.y * 0.25);
+          return;
+        }
+
         // Multi-depth parallax shift
         item.xTo(nx * item.depth.x);
         item.yTo(ny * item.depth.y);
@@ -523,6 +568,7 @@
       clearTimeout(returnTimer);
       returnTimer = setTimeout(() => {
         cardAnimators.forEach((item) => {
+          if (item.hovered) return;
           item.scaleXTo(1);
           item.scaleYTo(1);
           item.skewXTo(0);
@@ -531,13 +577,49 @@
       }, 140);
     });
 
-    // Hover magnification on individual cards
-    imgs.forEach((img) => {
-      img.addEventListener("mouseenter", () => {
-        gsap.to(img, { scale: 1.1, zIndex: 35, duration: 0.35, ease: "power2.out" });
+    // Hover magnification on every hero image (perimeter collage + center card)
+    cardAnimators.forEach((item) => {
+      const { el, isCenter, baseZ } = item;
+      const zoomScale = isCenter ? 1.38 : 1.36;
+
+      el.addEventListener("mouseenter", () => {
+        item.hovered = true;
+        el.classList.add("is-zoomed");
+        if (!isCenter && collageWrap) collageWrap.classList.add("has-hovered");
+        if (isCenter && youRow) youRow.classList.add("is-card-zoomed");
+
+        gsap.killTweensOf(el, "scaleX,scaleY,scale,skewX,skewY");
+        gsap.set(el, { zIndex: 60 });
+        gsap.to(el, {
+          scaleX: zoomScale,
+          scaleY: zoomScale,
+          skewX: 0,
+          skewY: 0,
+          duration: 0.35,
+          ease: "power3.out",
+        });
       });
-      img.addEventListener("mouseleave", () => {
-        gsap.to(img, { scale: 1, zIndex: "", duration: 0.45, ease: "power2.out" });
+
+      el.addEventListener("mouseleave", () => {
+        item.hovered = false;
+        el.classList.remove("is-zoomed");
+        if (!isCenter && collageWrap && !collageWrap.querySelector("img.is-zoomed")) {
+          collageWrap.classList.remove("has-hovered");
+        }
+        if (isCenter && youRow) youRow.classList.remove("is-card-zoomed");
+
+        gsap.killTweensOf(el, "scaleX,scaleY,scale,skewX,skewY");
+        gsap.to(el, {
+          scaleX: 1,
+          scaleY: 1,
+          skewX: 0,
+          skewY: 0,
+          duration: 0.42,
+          ease: "power3.out",
+          onComplete: () => {
+            if (!item.hovered) gsap.set(el, { zIndex: baseZ });
+          },
+        });
       });
     });
   };

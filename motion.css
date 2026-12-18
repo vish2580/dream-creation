@@ -152,6 +152,9 @@ html.lenis, html.lenis body {
 .hero-stage::before {
   display: none;
 }
+.hero .hero-collage.has-hovered {
+  z-index: 45;
+}
 .hero .hero-collage img {
   position: absolute;
   pointer-events: auto;
@@ -161,9 +164,10 @@ html.lenis, html.lenis body {
   transition: box-shadow 0.3s ease;
   border-radius: 4px;
 }
-.hero .hero-collage img:hover {
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
-  z-index: 35 !important;
+.hero .hero-collage img:hover,
+.hero .hero-collage img.is-zoomed {
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.88), 0 0 0 2px rgba(250, 224, 130, 0.68), 0 0 26px rgba(212, 175, 55, 0.32);
+  z-index: 55 !important;
 }
 
 .hero .brand-lockup,
