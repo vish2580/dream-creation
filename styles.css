@@ -58,6 +58,13 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "roboto-slab";
+  src: url("fonts/RobotoSlab-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --bg: #000;
@@ -946,14 +953,14 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.5rem;
-  width: min(1180px, 92%);
+  gap: 0.45rem;
+  width: min(1240px, 94%);
 }
 .t-row {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 1.25rem;
   flex-wrap: wrap;
 }
 .tagline .clip {
@@ -971,14 +978,32 @@ textarea {
 }
 .tagline .clip.sans > span {
   font-family: "gilroy-regular", var(--sans);
-  font-size: clamp(2.5rem, 5.5vw, 72px);
+  font-size: clamp(1.35rem, 2.7vw, 38px);
   letter-spacing: -0.02em;
   text-transform: uppercase;
 }
+.tagline .clip.serif-lg {
+  padding: 0 0.08em;
+}
 .tagline .clip.serif-lg > span {
   font-family: "nyght-serif-light-italic", serif;
-  font-size: clamp(2.75rem, 6vw, 88px);
+  font-size: clamp(1.65rem, 3.3vw, 48px);
   letter-spacing: -0.02em;
+}
+.tagline .clip.clip--sm {
+  line-height: 1.28;
+  padding: 0.05em 0.16em;
+}
+.tagline .clip.sans.clip--sm > span,
+.tagline .clip.serif-lg.clip--sm > span {
+  font-family: "roboto-slab", "Roboto Slab", Georgia, serif;
+  font-size: clamp(2.45rem, 5vw, 74px);
+  font-weight: 700;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #f5d87e;
+  text-shadow: 0 2px 18px rgba(212, 175, 55, 0.28);
 }
 .tagline .clip.stack-words > span {
   font-family: "gilroy-regular", var(--sans);
@@ -2179,10 +2204,14 @@ textarea {
     transform: none;
   }
   .tagline .clip.sans > span {
-    font-size: clamp(1.35rem, 6.8vw, 1.95rem);
+    font-size: clamp(0.92rem, 3.9vw, 1.2rem);
   }
   .tagline .clip.serif-lg > span {
-    font-size: clamp(1.55rem, 7.8vw, 2.3rem);
+    font-size: clamp(1.08rem, 4.6vw, 1.45rem);
+  }
+  .tagline .clip.sans.clip--sm > span,
+  .tagline .clip.serif-lg.clip--sm > span {
+    font-size: clamp(1.35rem, 6vw, 1.95rem);
   }
   .page-hero {
     padding: 6.5rem 1.15rem 2.25rem;
