@@ -1330,62 +1330,40 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 13. The Grand Closer Red Split Curtains (Dream Creations Logo & Centered Tagline)
+  // 13. Grand Finale Dream Creations Brand Sign-Off & Scroll To Top
   // ---------------------------------------------------------------------------
   const closer = document.getElementById("closer");
-  const leftDoor = document.querySelector(".red-split .half.left");
-  const rightDoor = document.querySelector(".red-split .half.right");
+  const closerLogo = document.querySelector(".closer-brand-logo");
   const curtainTagline = document.getElementById("curtain-center-tagline");
   const toTopBtn = document.getElementById("to-top");
 
-  if (closer && leftDoor && rightDoor && !reduce) {
-    // Initial states: doors open outside screen
-    gsap.set(leftDoor, { xPercent: -100 });
-    gsap.set(rightDoor, { xPercent: 100 });
-    if (curtainTagline) gsap.set(curtainTagline, { y: 18, opacity: 0 });
-    if (toTopBtn) gsap.set(toTopBtn, { scale: 0, opacity: 0 });
-
-    const closerTl = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".closer",
-        start: "top 60%",
-        end: "bottom bottom",
-        scrub: 0.35,
-      },
-    });
-
-    // Slide curtains shut smoothly as closer fills viewport, locking cleanly at 100% bottom
-    closerTl.to(leftDoor, { xPercent: 0, ease: "power2.inOut", duration: 0.85 }, 0);
-    closerTl.to(rightDoor, { xPercent: 0, ease: "power2.inOut", duration: 0.85 }, 0);
-
-    // Fade in centered tagline right as doors close together
-    if (curtainTagline) {
-      closerTl.to(
-        curtainTagline,
-        { y: 0, opacity: 1, ease: "power3.out", duration: 0.45 },
-        0.48
-      );
-    }
-
-    // Pop in "Top ↑" button cleanly below curtain tagline
-    if (toTopBtn) {
-      closerTl.to(
-        toTopBtn,
-        { scale: 1, opacity: 1, ease: "back.out(1.8)", duration: 0.35 },
-        0.65
+  if (closer && !reduce) {
+    const finaleTargets = [closerLogo, curtainTagline].filter(Boolean);
+    if (finaleTargets.length) {
+      gsap.fromTo(
+        finaleTargets,
+        { y: 24, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          duration: 0.75,
+          stagger: 0.14,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: closer,
+            start: "top 95%",
+            once: true,
+          },
+        }
       );
     }
   }
 
   // Scroll to top with Lenis
   toTopBtn?.addEventListener("click", () => {
-    if (leftDoor && rightDoor) {
-      gsap.to(leftDoor, { xPercent: -100, duration: 0.8, ease: "power3.inOut" });
-      gsap.to(rightDoor, { xPercent: 100, duration: 0.8, ease: "power3.inOut" });
-    }
     if (lenis) {
       lenis.scrollTo(0, {
-        duration: 2.2,
+        duration: 2.0,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       });
     } else {

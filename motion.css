@@ -20,42 +20,39 @@ html.lenis, html.lenis body {
   pointer-events: none;
 }
 
-/* ---------- Custom Golden Aura Cursor Follower ---------- */
+/* ---------- Custom Dream Creations Logo Cursor Follower ---------- */
 .custom-cursor {
   position: fixed;
   top: 0;
   left: 0;
-  width: 32px;
-  height: 32px;
-  margin-left: -16px;
-  margin-top: -1px;
+  width: 84px;
+  height: auto;
+  margin-left: 12px;
+  margin-top: 12px;
   pointer-events: none;
   z-index: 99999;
   mix-blend-mode: normal;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.25s ease;
   opacity: 0;
 }
 .custom-cursor.is-visible {
   opacity: 1;
 }
-.custom-cursor .cursor-dot {
+.custom-cursor .cursor-logo {
+  display: block;
   width: 100%;
-  height: 100%;
-  background: radial-gradient(circle, rgba(250, 224, 130, 0.16) 0%, transparent 72%);
-  border: 1.5px solid rgba(250, 224, 130, 0.55);
-  border-radius: 50%;
-  box-shadow: 0 0 18px rgba(212, 175, 55, 0.38);
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.45)) drop-shadow(0 4px 12px rgba(0, 0, 0, 0.85));
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease;
   will-change: transform;
 }
-.custom-cursor.is-hover .cursor-dot {
-  transform: scale(1.45);
-  border-color: #ffd700;
-  background: radial-gradient(circle, rgba(255, 215, 0, 0.22) 0%, transparent 72%);
-  box-shadow: 0 0 26px rgba(255, 215, 0, 0.72);
+.custom-cursor.is-hover .cursor-logo {
+  transform: scale(1.16);
+  filter: drop-shadow(0 0 16px rgba(255, 215, 0, 0.8)) drop-shadow(0 4px 14px rgba(0, 0, 0, 0.9));
 }
-.custom-cursor.is-active .cursor-dot {
-  transform: scale(0.95);
+.custom-cursor.is-active .cursor-logo {
+  transform: scale(0.92);
 }
 @media (pointer: coarse) {
   .custom-cursor {
@@ -1006,159 +1003,60 @@ html.lenis, html.lenis body {
   color: rgba(255, 255, 255, 0.75);
 }
 
-/* ---------- Closer Red Split Doors & Scroll To Top ---------- */
+/* ---------- Grand Finale Dream Creations Brand Section & Scroll To Top ---------- */
 .closer {
   position: relative;
   width: 100%;
-  height: 100vh;
-  height: 100dvh;
-  min-height: 540px;
+  min-height: 68vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(4.5rem, 9vh, 7.5rem) 1.5rem clamp(5rem, 10vh, 8rem);
   overflow: hidden;
   background: transparent;
 }
-.closer-sticky {
+.closer-brand-stage {
   position: relative;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  display: grid;
-  place-items: center;
-}
-.closer-backdrop {
+  width: min(92vw, 860px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 2rem;
   z-index: 5;
 }
-.closer-backdrop .cb-eyebrow {
-  margin: 0 0 0.75rem;
-  font-family: "gilroy-bold", var(--sans);
-  font-size: 12px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: #fae082;
-}
-.closer-backdrop .cb-tagline {
-  margin: 0;
-  font-family: "nyght-serif-light-italic", serif;
-  font-size: clamp(2rem, 5vw, 4.5rem);
-  font-style: italic;
-  color: rgba(255, 252, 246, 0.85);
-}
-.red-split {
+.closer-logo-glow {
   position: absolute;
-  inset: 0;
-  z-index: 20;
+  top: 24%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(260px, 44vw, 560px);
+  height: clamp(140px, 22vw, 260px);
+  background: radial-gradient(ellipse at center, rgba(212, 175, 55, 0.24) 0%, rgba(184, 134, 11, 0.08) 48%, transparent 76%);
+  filter: blur(28px);
   pointer-events: none;
-  overflow: hidden;
+  z-index: 0;
 }
-.red-split .half {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 50%;
-  background:
-    linear-gradient(180deg, #060504 0%, #100c06 38%, #181107 62%, #090704 100%);
-  color: #fffcf6;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  will-change: transform;
-}
-.red-split .half::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background:
-    linear-gradient(180deg, rgba(250, 224, 130, 0.12) 0%, transparent 14%, transparent 86%, rgba(212, 175, 55, 0.14) 100%);
-  z-index: 1;
-}
-.red-split .half::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(circle at 50% 48%, rgba(212, 175, 55, 0.22) 0%, transparent 70%);
-  z-index: 1;
-}
-.red-split .half.left::after {
-  background: radial-gradient(circle 680px at 100% 48%, rgba(212, 175, 55, 0.26) 0%, rgba(184, 134, 11, 0.1) 44%, transparent 82%);
-}
-.red-split .half.right::after {
-  background: radial-gradient(circle 680px at 0% 48%, rgba(212, 175, 55, 0.26) 0%, rgba(184, 134, 11, 0.1) 44%, transparent 82%);
-}
-.red-split .half.left {
-  left: 0;
-  justify-content: flex-end;
-  padding-right: 0.6rem;
-}
-.red-split .half.right {
-  right: 0;
-  justify-content: flex-start;
-  padding-left: 0.6rem;
-}
-.red-split .split-lines {
+.closer-brand-logo {
   position: relative;
   z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-.red-split .half.left .split-lines {
-  align-items: flex-end;
-}
-.red-split .half.right .split-lines {
-  align-items: flex-start;
-}
-.curtain-logo-half {
-  width: clamp(135px, 15vw, 190px);
-  aspect-ratio: 425.5 / 251;
-  position: relative;
-  overflow: hidden;
-  transform: translateY(clamp(-155px, -18.5vh, -108px));
-  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 18px rgba(212, 175, 55, 0.25));
-}
-.curtain-logo-half.left-half {
-  margin-left: auto;
-  margin-right: -0.6rem;
-}
-.curtain-logo-half.right-half {
-  margin-right: auto;
-  margin-left: -0.6rem;
-}
-.curtain-logo-half.left-half img {
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 100%;
-  width: 200%;
-  max-width: none;
-  object-fit: fill;
-}
-.curtain-logo-half.right-half img {
-  position: absolute;
-  right: 0;
-  top: 0;
-  height: 100%;
-  width: 200%;
-  max-width: none;
-  object-fit: fill;
+  width: clamp(240px, 34vw, 440px);
+  max-width: 88vw;
+  height: auto;
+  display: block;
+  margin: 0 auto 1.65rem;
+  filter: drop-shadow(0 8px 28px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 24px rgba(212, 175, 55, 0.34));
+  will-change: transform, opacity;
 }
 .curtain-center-tagline {
-  position: absolute;
-  left: 0;
-  right: 0;
-  margin: 0 auto;
-  top: calc(50% - 52px);
-  width: min(92vw, 820px);
+  position: relative;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  z-index: 23;
-  pointer-events: none;
+  z-index: 2;
   will-change: transform, opacity;
 }
 .curtain-ornament {
