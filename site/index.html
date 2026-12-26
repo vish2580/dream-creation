@@ -1,848 +1,959 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dream Creations · We Turn Moments Into Memories</title>
-    <meta name="description" content="Dream Creations — We turn moments into memories you can never forget. ESTD 2020, India." />
-    <link rel="icon" type="image/png" href="logo/dream-creations-logo.png" />
-    <link rel="shortcut icon" type="image/png" href="logo/dream-creations-logo.png" />
-    <link rel="apple-touch-icon" href="logo/dream-creations-logo.png" />
-    <!-- SEO & Google Search Block -->
-    <link rel="canonical" href="https://www.dreamcreations.events/" />
-    <meta name="theme-color" content="#050403" />
-    <link rel="manifest" href="site.webmanifest" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Dream Creations" />
-    <meta property="og:title" content="Dream Creations · We Turn Moments Into Memories" />
-    <meta property="og:description" content="Dream Creations — We turn moments into memories you can never forget. ESTD 2020, India." />
-    <meta property="og:url" content="https://www.dreamcreations.events/" />
-    <meta property="og:image" content="https://www.dreamcreations.events/logo/logo-square-512.png" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dreamcreations.events/#organization","name":"Dream Creations","url":"https://www.dreamcreations.events/","logo":{"@type":"ImageObject","url":"https://www.dreamcreations.events/logo/logo-square-512.png","width":512,"height":512},"image":"https://www.dreamcreations.events/logo/logo-square-512.png","telephone":"+91-91441-91442","email":"dreamcreations511@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1st Floor, Manjushree Complex, Pranami Mandir Rd, Ward 40, Haidar Para","addressLocality":"Siliguri","addressRegion":"West Bengal","postalCode":"734001","addressCountry":"IN"},"sameAs":["https://www.instagram.com/dreamcreations.events/"]},{"@type":"WebSite","@id":"https://www.dreamcreations.events/#website","url":"https://www.dreamcreations.events/","name":"Dream Creations","publisher":{"@id":"https://www.dreamcreations.events/#organization"}}]}</script>
-    <!-- /SEO & Google Search Block -->
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="motion.css" />
-  </head>
-  <body>
-    <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
-      <div class="cursor-dot"></div>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dream Creations · We Turn Moments Into Memories</title>
+  <meta name="description"
+    content="Dream Creations — We turn moments into memories you can never forget. ESTD 2020, India." />
+  <link rel="icon" type="image/png" href="logo/dream-creations-logo.png" />
+  <link rel="shortcut icon" type="image/png" href="logo/dream-creations-logo.png" />
+  <link rel="apple-touch-icon" href="logo/dream-creations-logo.png" />
+  <!-- SEO & Google Search Block -->
+  <link rel="canonical" href="https://www.dreamcreations.events/" />
+  <meta name="theme-color" content="#050403" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dream Creations" />
+  <meta property="og:title" content="Dream Creations · We Turn Moments Into Memories" />
+  <meta property="og:description"
+    content="Dream Creations — We turn moments into memories you can never forget. ESTD 2020, India." />
+  <meta property="og:url" content="https://www.dreamcreations.events/" />
+  <meta property="og:image" content="https://www.dreamcreations.events/logo/logo-square-512.png" />
+  <script
+    type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.dreamcreations.events/#organization","name":"Dream Creations","url":"https://www.dreamcreations.events/","logo":{"@type":"ImageObject","url":"https://www.dreamcreations.events/logo/logo-square-512.png","width":512,"height":512},"image":"https://www.dreamcreations.events/logo/logo-square-512.png","telephone":"+91-91441-91442","email":"dreamcreations511@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1st Floor, Manjushree Complex, Pranami Mandir Rd, Ward 40, Haidar Para","addressLocality":"Siliguri","addressRegion":"West Bengal","postalCode":"734001","addressCountry":"IN"},"sameAs":["https://www.instagram.com/dreamcreations.events/"]},{"@type":"WebSite","@id":"https://www.dreamcreations.events/#website","url":"https://www.dreamcreations.events/","name":"Dream Creations","publisher":{"@id":"https://www.dreamcreations.events/#organization"}}]}</script>
+  <!-- /SEO & Google Search Block -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="motion.css" />
+</head>
+
+<body>
+  <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+  </div>
+  <div class="preloader" id="preloader" role="status" aria-live="polite">
+    <div class="preloader-curtain left">
+      <div class="curtain-line"></div>
     </div>
-    <div class="preloader" id="preloader" role="status" aria-live="polite">
-      <div class="preloader-curtain left"><div class="curtain-line"></div></div>
-      <div class="preloader-curtain right"><div class="curtain-line"></div></div>
-      <span class="preloader-count" id="preloader-count">0</span>
+    <div class="preloader-curtain right">
+      <div class="curtain-line"></div>
     </div>
-    <header class="site-header">
-      <div class="header-left">
-        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-          <div class="menu-bars" aria-hidden="true">
-            <span class="bar bar-top"></span>
-            <span class="bar bar-mid"></span>
-            <span class="bar bar-bot"></span>
-          </div>
-          <span class="menu-label">Menu</span>
-        </button>
+    <span class="preloader-count" id="preloader-count">0</span>
+  </div>
+  <header class="site-header">
+    <div class="header-left">
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <div class="menu-bars" aria-hidden="true">
+          <span class="bar bar-top"></span>
+          <span class="bar bar-mid"></span>
+          <span class="bar bar-bot"></span>
+        </div>
+        <span class="menu-label">Menu</span>
+      </button>
+    </div>
+    <div class="header-center">
+      <a href="index.html" aria-label="Dream Creations home">
+        <img src="logo/dream-creations-logo.png" alt="Dream Creations" />
+      </a>
+    </div>
+    <div class="header-right">
+      <a href="contact-us.html" class="btn-book-now" aria-label="Book Now">
+        <span class="btn-3d-box">
+          <span class="btn-text">Book Now</span>
+          <span class="btn-sparkle" aria-hidden="true">✦</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <nav class="nav-drawer" id="nav-drawer" aria-label="Primary Navigation">
+    <div class="nav-drawer-inner">
+      <div class="nav-drawer-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="projects.html">Projects</a>
+        <a href="faqs.html">FAQ</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact-us.html">Contact Us</a>
       </div>
-      <div class="header-center">
-        <a href="index.html" aria-label="Dream Creations home">
-          <img src="logo/dream-creations-logo.png" alt="Dream Creations" />
-        </a>
+      <div class="nav-drawer-divider" aria-hidden="true"></div>
+      <div class="nav-drawer-contact">
+        <span>📞 <a href="tel:+919144191442">+91 91441 91442</a></span>
+        <span>✉ <a href="mailto:dreamcreations511@gmail.com">dreamcreations511@gmail.com</a></span>
+        <span>📍 Siliguri, West Bengal</span>
       </div>
-      <div class="header-right">
-        <a href="contact-us.html" class="btn-book-now" aria-label="Book Now">
-          <span class="btn-3d-box">
-            <span class="btn-text">Book Now</span>
-            <span class="btn-sparkle" aria-hidden="true">✦</span>
-          </span>
-        </a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- SECTION 1: 1ST SLIDE (HERO) -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-stage">
+        <div class="hero-initial-orb" id="hero-initial-orb" aria-hidden="true"></div>
+        <p class="hero-kicker desktop-only">Dream Creations</p>
+        <p class="mobile-kicker mobile-only">DREAM CREATIONS</p>
+
+        <div class="hero-collage" aria-hidden="true">
+          <img class="h1 desktop-only" src="images/dc-photos/ifs05887.jpg" alt="Royal Wedding Floral Gateway" />
+          <img class="h2 desktop-only" src="images/dc-photos/dsc08952.jpg" alt="Luxury Palace Banquet Stage" />
+          <img class="h3 desktop-only" src="images/dc-photos/ifs07471.jpg" alt="Royal Wedding Baraat Entry" />
+          <img class="h4 desktop-only" src="images/dc-photos/dsc08698.jpg" alt="Draped Silk Canopy Reception" />
+          <img class="h5 desktop-only" src="images/dc-photos/dsc00367.jpg" alt="Live Event Crystal Stage" />
+          <img class="h6 desktop-only" src="images/dc-photos/dsc08740.jpg" alt="Whimsical Pastel Celebration" />
+          <img class="h7 desktop-only" src="images/dc-photos/ifs07774.jpg" alt="Grand Golden Palace Mandap" />
+          <img class="h8 desktop-only" src="images/dc-photos/ifs07981.jpg" alt="Vedic Rose Mandap Stage" />
+          <img class="h9 desktop-only" src="images/dc-photos/ifs07006.jpg" alt="Live Musical Night Concert" />
+
+          <img class="mh1 mobile-only" src="images/dc-photos/ifs05887.jpg" alt="" />
+          <img class="mh2 mobile-only" src="images/dc-photos/dsc08952.jpg" alt="" />
+          <img class="mh3 mobile-only" src="images/dc-photos/ifs07471.jpg" alt="" />
+          <img class="mh4 mobile-only" src="images/dc-photos/dsc08698.jpg" alt="" />
+          <img class="mh5 mobile-only" src="images/dc-photos/dsc00367.jpg" alt="" />
+          <img class="mh6 mobile-only" src="images/dc-photos/dsc08740.jpg" alt="" />
+          <img class="mh7 mobile-only" src="images/dc-photos/ifs07774.jpg" alt="" />
+          <img class="mh8 mobile-only" src="images/dc-photos/ifs07981.jpg" alt="" />
+        </div>
+
+        <div class="hero-center">
+          <div class="hero-stack">
+            <div class="brand-lockup desktop-only">
+              <span class="we-are">We are</span>
+              <div class="hero-brand-badge">
+                <img class="hero-logo" src="logo/dream-creations-logo.png" alt="Dream Creations Logo" />
+              </div>
+              <span class="tag">we turn moments into...</span>
+            </div>
+
+            <div class="headline" aria-label="Memories - You Can Never Forget">
+              <div class="headline-row stories-row">
+                <span class="hero-text-memories" data-split="l">Memories</span>
+                <span class="dash" data-split="r" aria-hidden="true"></span>
+              </div>
+              <div class="headline-row you-row">
+                <span class="hero-text-you" data-split="l">YOU</span>
+                <div class="hero-center-card" data-split="c" aria-label="Featured Dream Creations Wedding Stage">
+                  <img src="images/dc-photos/dsc_5401.jpg" alt="Royal Throne Stage Floral Art" />
+                </div>
+                <span class="hero-text-can" data-split="r">CAN</span>
+              </div>
+              <div class="headline-row step-row">
+                <span class="hero-text-never" data-split="l">Never</span>
+                <span class="hero-text-forget" data-split="r">FORGET</span>
+              </div>
+            </div>
+
+            <p class="hero-meta">ESTD 2020 • INDIA</p>
+          </div>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <nav class="nav-drawer" id="nav-drawer" aria-label="Primary Navigation">
-      <div class="nav-drawer-inner">
-        <div class="nav-drawer-links">
-          <a href="index.html" class="active">Home</a>
-          <a href="about-us.html">About Us</a>
-          <a href="projects.html">Projects</a>
-          <a href="faqs.html">FAQ</a>
-          <a href="blogs.html">Blogs</a>
-          <a href="contact-us.html">Contact Us</a>
+    <!-- SECTION 2: 2ND SLIDE (TAGLINE & MANIFESTO) -->
+    <section class="tagline" aria-label="Tagline">
+      <img class="tagline-curve" src="images/tagline/tagline-curve.webp" alt="" />
+      <div class="tagline-inner">
+        <div class="tagline-stats">
+          <span class="clip"><span>MOMENTS THAT MATTER</span></span>
+          <img class="tagline-spike" src="images/tagline/tagline-spike.webp" alt="" />
+          <span class="clip"><span>7+ YEARS OF EXPERIENCE</span></span>
         </div>
-        <div class="nav-drawer-divider" aria-hidden="true"></div>
-        <div class="nav-drawer-contact">
-          <span>📞 <a href="tel:+919144191442">+91 91441 91442</a></span>
-          <span>✉ <a href="mailto:dreamcreations511@gmail.com">dreamcreations511@gmail.com</a></span>
-          <span>📍 Siliguri, West Bengal</span>
+        <div class="tagline-rows" aria-hidden="true">
+          <div class="t-row">
+            <span class="clip sans"><span>WE</span></span>
+            <span class="clip sans"><span>ARE</span></span>
+            <span class="clip sans"><span>A</span></span>
+            <span class="clip sans"><span>TEAM</span></span>
+            <span class="clip sans"><span>OF</span></span>
+          </div>
+          <div class="t-row">
+            <span class="clip serif-lg rule"><span>VISIONARY</span></span>
+            <img class="tagline-bullet" src="images/tagline/tagline-bullet.webp" alt="" />
+            <span class="clip sans clip--sm"><span>EVENT</span></span>
+            <span class="clip sans clip--sm"><span>PLANNERS</span></span>
+          </div>
+          <div class="t-row">
+            <span class="clip sans"><span>&amp;</span></span>
+            <span class="clip serif-lg rule"><span>CREATIVE</span></span>
+            <span class="clip sans clip--sm"><span>THINKERS,</span></span>
+          </div>
+          <div class="t-row">
+            <span class="clip serif-lg"><span>COMMITTED</span></span>
+            <span class="clip serif-lg"><span>TO</span></span>
+            <span class="clip serif-lg"><span>CREATING</span></span>
+          </div>
+          <div class="t-row">
+            <span class="clip serif-lg rule clip--sm"><span>MOMENTS</span></span>
+            <span class="clip serif-lg"><span>THAT</span></span>
+            <span class="clip serif-lg rule clip--sm"><span>MATTER.</span></span>
+          </div>
         </div>
       </div>
-    </nav>
+    </section>
 
-    <main>
-      <!-- SECTION 1: 1ST SLIDE (HERO) -->
-      <section class="hero" aria-label="Hero">
-        <div class="hero-stage">
-          <div class="hero-initial-orb" id="hero-initial-orb" aria-hidden="true"></div>
-          <p class="hero-kicker desktop-only">Dream Creations</p>
-          <p class="mobile-kicker mobile-only">DREAM CREATIONS</p>
-
-          <div class="hero-collage" aria-hidden="true">
-            <img class="h1 desktop-only" src="images/dc-photos/ifs05887.jpg" alt="Royal Wedding Floral Gateway" />
-            <img class="h2 desktop-only" src="images/dc-photos/dsc08952.jpg" alt="Luxury Palace Banquet Stage" />
-            <img class="h3 desktop-only" src="images/dc-photos/ifs07471.jpg" alt="Royal Wedding Baraat Entry" />
-            <img class="h4 desktop-only" src="images/dc-photos/dsc08698.jpg" alt="Draped Silk Canopy Reception" />
-            <img class="h5 desktop-only" src="images/dc-photos/dsc00367.jpg" alt="Live Event Crystal Stage" />
-            <img class="h6 desktop-only" src="images/dc-photos/dsc08740.jpg" alt="Whimsical Pastel Celebration" />
-            <img class="h7 desktop-only" src="images/dc-photos/ifs07774.jpg" alt="Grand Golden Palace Mandap" />
-            <img class="h8 desktop-only" src="images/dc-photos/ifs07981.jpg" alt="Vedic Rose Mandap Stage" />
-            <img class="h9 desktop-only" src="images/dc-photos/ifs07006.jpg" alt="Live Musical Night Concert" />
-
-            <img class="mh1 mobile-only" src="images/dc-photos/ifs05887.jpg" alt="" />
-            <img class="mh2 mobile-only" src="images/dc-photos/dsc08952.jpg" alt="" />
-            <img class="mh3 mobile-only" src="images/dc-photos/ifs07471.jpg" alt="" />
-            <img class="mh4 mobile-only" src="images/dc-photos/dsc08698.jpg" alt="" />
-            <img class="mh5 mobile-only" src="images/dc-photos/dsc00367.jpg" alt="" />
-            <img class="mh6 mobile-only" src="images/dc-photos/dsc08740.jpg" alt="" />
-            <img class="mh7 mobile-only" src="images/dc-photos/ifs07774.jpg" alt="" />
-            <img class="mh8 mobile-only" src="images/dc-photos/ifs07981.jpg" alt="" />
+    <!-- SECTION 3: SERVICES -->
+    <section class="services" id="services">
+      <div class="center-head services-head">
+        <h2 class="section-title">Services<span class="dot">.</span></h2>
+        <p class="section-sub">Our Expertise</p>
+      </div>
+      <div class="services-pin">
+        <div class="services-stage" id="services-stage">
+          <!-- Stage background stills with bottom-to-top clip wipe -->
+          <div class="stage-posters">
+            <img class="stage-poster active" src="images/dc-photos/ifs07774.jpg" alt="Wedding Events &amp; Engagements"
+              data-idx="0" />
+            <img class="stage-poster" src="images/dc-photos/dsc00280.jpg" alt="Corporate Events &amp; Conferences"
+              data-idx="1" />
+            <img class="stage-poster" src="images/dc-photos/ifs07006.jpg" alt="Musical Nights &amp; Live Events"
+              data-idx="2" />
+            <img class="stage-poster" src="images/dc-photos/dsc08740.jpg" alt="Social Celebrations" data-idx="3" />
           </div>
 
-          <div class="hero-center">
-            <div class="hero-stack">
-              <div class="brand-lockup desktop-only">
-                <span class="we-are">We are</span>
-                <div class="hero-brand-badge">
-                  <img class="hero-logo" src="logo/dream-creations-logo.png" alt="Dream Creations Logo" />
-                </div>
-                <span class="tag">we turn moments into...</span>
-              </div>
-
-              <div class="headline" aria-label="Memories - You Can Never Forget">
-                <div class="headline-row stories-row">
-                  <span class="hero-text-memories" data-split="l">Memories</span>
-                  <span class="dash" data-split="r" aria-hidden="true"></span>
-                </div>
-                <div class="headline-row you-row">
-                  <span class="hero-text-you" data-split="l">YOU</span>
-                  <div class="hero-center-card" data-split="c" aria-label="Featured Dream Creations Wedding Stage">
-                    <img src="images/dc-photos/dsc_5401.jpg" alt="Royal Throne Stage Floral Art" />
-                  </div>
-                  <span class="hero-text-can" data-split="r">CAN</span>
-                </div>
-                <div class="headline-row step-row">
-                  <span class="hero-text-never" data-split="l">Never</span>
-                  <span class="hero-text-forget" data-split="r">FORGET</span>
-                </div>
-              </div>
-
-              <p class="hero-meta">ESTD 2020 • INDIA</p>
+          <!-- Background Outline Text Images (rolling from down to up) -->
+          <div class="stage-text-bg-track" aria-hidden="true">
+            <div class="text-bg-item active" data-idx="0">
+              <span class="stage-outline-svc">WEDDINGS</span>
+            </div>
+            <div class="text-bg-item" data-idx="1">
+              <span class="stage-outline-svc">CORPORATE</span>
+            </div>
+            <div class="text-bg-item" data-idx="2">
+              <span class="stage-outline-svc">CONCERTS</span>
+            </div>
+            <div class="text-bg-item" data-idx="3">
+              <span class="stage-outline-svc">CELEBRATE</span>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- SECTION 2: 2ND SLIDE (TAGLINE & MANIFESTO) -->
-      <section class="tagline" aria-label="Tagline">
-        <img class="tagline-curve" src="images/tagline/tagline-curve.webp" alt="" />
-        <div class="tagline-inner">
-          <div class="tagline-stats">
-            <span class="clip"><span>MOMENTS THAT MATTER</span></span>
-            <img class="tagline-spike" src="images/tagline/tagline-spike.webp" alt="" />
-            <span class="clip"><span>7+ YEARS OF EXPERIENCE</span></span>
-          </div>
-          <div class="tagline-rows" aria-hidden="true">
-            <div class="t-row">
-              <span class="clip sans"><span>WE</span></span>
-              <span class="clip sans"><span>ARE</span></span>
-              <span class="clip sans"><span>A</span></span>
-              <span class="clip sans"><span>TEAM</span></span>
-              <span class="clip sans"><span>OF</span></span>
-            </div>
-            <div class="t-row">
-              <span class="clip serif-lg rule"><span>VISIONARY</span></span>
-              <img class="tagline-bullet" src="images/tagline/tagline-bullet.webp" alt="" />
-              <span class="clip sans clip--sm"><span>EVENT</span></span>
-              <span class="clip sans clip--sm"><span>PLANNERS</span></span>
-            </div>
-            <div class="t-row">
-              <span class="clip sans"><span>&amp;</span></span>
-              <span class="clip serif-lg rule"><span>CREATIVE</span></span>
-              <span class="clip sans clip--sm"><span>THINKERS,</span></span>
-            </div>
-            <div class="t-row">
-              <span class="clip serif-lg"><span>COMMITTED</span></span>
-              <span class="clip serif-lg"><span>TO</span></span>
-              <span class="clip serif-lg"><span>CREATING</span></span>
-            </div>
-            <div class="t-row">
-              <span class="clip serif-lg rule clip--sm"><span>MOMENTS</span></span>
-              <span class="clip serif-lg"><span>THAT</span></span>
-              <span class="clip serif-lg rule clip--sm"><span>MATTER.</span></span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 3: SERVICES -->
-      <section class="services" id="services">
-        <div class="center-head services-head">
-          <h2 class="section-title">Services<span class="dot">.</span></h2>
-          <p class="section-sub">Our Expertise</p>
-        </div>
-        <div class="services-pin">
-          <div class="services-stage" id="services-stage">
-            <!-- Stage background stills with bottom-to-top clip wipe -->
-            <div class="stage-posters">
-              <img class="stage-poster active" src="images/dc-photos/ifs07774.jpg" alt="Wedding Events &amp; Engagements" data-idx="0" />
-              <img class="stage-poster" src="images/dc-photos/dsc00280.jpg" alt="Corporate Events &amp; Conferences" data-idx="1" />
-              <img class="stage-poster" src="images/dc-photos/ifs07006.jpg" alt="Musical Nights &amp; Live Events" data-idx="2" />
-              <img class="stage-poster" src="images/dc-photos/dsc08740.jpg" alt="Social Celebrations" data-idx="3" />
-            </div>
-
-            <!-- Background Outline Text Images (rolling from down to up) -->
-            <div class="stage-text-bg-track" aria-hidden="true">
-              <div class="text-bg-item active" data-idx="0">
-                <span class="stage-outline-svc">WEDDINGS</span>
-              </div>
-              <div class="text-bg-item" data-idx="1">
-                <span class="stage-outline-svc">CORPORATE</span>
-              </div>
-              <div class="text-bg-item" data-idx="2">
-                <span class="stage-outline-svc">CONCERTS</span>
-              </div>
-              <div class="text-bg-item" data-idx="3">
-                <span class="stage-outline-svc">CELEBRATE</span>
-              </div>
-            </div>
-
-            <!-- Center 3D Video Card Stack (wiping from down to up) -->
-            <div class="service-card">
-              <div class="card-video-wrap active" data-idx="0">
-                <video class="card-video" muted loop playsinline autoplay preload="auto" poster="videos/posters/wedding.jpg" data-idx="0">
-                  <source src="videos/wedding.mp4" type="video/mp4" />
-                </video>
-              </div>
-              <div class="card-video-wrap" data-idx="1">
-                <video class="card-video" muted loop playsinline autoplay preload="auto" poster="videos/posters/live-events-celebrations.jpg" data-idx="1">
-                  <source src="videos/live-events-celebrations.mp4" type="video/mp4" />
-                </video>
-              </div>
-              <div class="card-video-wrap" data-idx="2">
-                <video class="card-video" muted loop playsinline autoplay preload="auto" poster="videos/posters/musical-night.jpg" data-idx="2">
-                  <source src="videos/musical-night.mp4" type="video/mp4" />
-                </video>
-              </div>
-              <div class="card-video-wrap" data-idx="3">
-                <video class="card-video" muted loop playsinline autoplay preload="auto" poster="videos/posters/sunburn.jpg" data-idx="3">
-                  <source src="videos/sunburn.mp4" type="video/mp4" />
-                </video>
-              </div>
-            </div>
-
-            <!-- Left and Right Animated Text Lines (rolling from down to up) -->
-            <div class="service-text-columns" aria-hidden="true">
-              <div class="service-col service-col-left">
-                <div class="service-line-item active" data-idx="0">
-                  <h2>Wedding Events</h2><span class="dot">.</span>
-                </div>
-                <div class="service-line-item" data-idx="1">
-                  <h2>Corporate Events</h2><span class="dot">.</span>
-                </div>
-                <div class="service-line-item" data-idx="2">
-                  <h2>Musical Nights</h2><span class="dot">.</span>
-                </div>
-                <div class="service-line-item" data-idx="3">
-                  <h2>Social Events</h2><span class="dot">.</span>
-                </div>
-              </div>
-              <div class="service-col service-col-right">
-                <div class="service-line-item active" data-idx="0">
-                  <h2>&amp; Engagements</h2><span class="dot">.</span>
-                </div>
-                <div class="service-line-item" data-idx="1">
-                  <h2>&amp; Conferences</h2><span class="dot">.</span>
-                </div>
-                <div class="service-line-item" data-idx="2">
-                  <h2>&amp; Live Events</h2><span class="dot">.</span>
-                </div>
-                <div class="service-line-item" data-idx="3">
-                  <h2>&amp; Celebrations</h2><span class="dot">.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Comprehensive Services Grid -->
-        <div class="services-overview-grid">
-          <div class="service-overview-card" data-service="wedding">
-            <div class="soc-video-box">
-              <video class="soc-video" muted loop playsinline autoplay preload="metadata" poster="videos/posters/wedding.jpg">
+          <!-- Center 3D Video Card Stack (wiping from down to up) -->
+          <div class="service-card">
+            <div class="card-video-wrap active" data-idx="0">
+              <video class="card-video" muted loop playsinline autoplay preload="auto"
+                poster="videos/posters/wedding.jpg" data-idx="0">
                 <source src="videos/wedding.mp4" type="video/mp4" />
               </video>
             </div>
-            <span class="soc-num">01 / EXPERTISE</span>
-            <h3>Wedding Events &amp; Engagements</h3>
-            <p>From grand destination weddings to bespoke engagements, we curate magical settings, royal floral mandaps, and seamless guest hospitality crafted with emotion and grandeur.</p>
-          </div>
-          <div class="service-overview-card" data-service="corporate">
-            <div class="soc-video-box">
-              <video class="soc-video" muted loop playsinline autoplay preload="metadata" poster="videos/posters/live-events-celebrations.jpg">
+            <div class="card-video-wrap" data-idx="1">
+              <video class="card-video" muted loop playsinline autoplay preload="auto"
+                poster="videos/posters/live-events-celebrations.jpg" data-idx="1">
                 <source src="videos/live-events-celebrations.mp4" type="video/mp4" />
               </video>
             </div>
-            <span class="soc-num">02 / EXPERTISE</span>
-            <h3>Corporate Events &amp; Conferences</h3>
-            <p>High-stakes executive summits, annual symposiums, and brand launches planned with clockwork precision, cutting-edge AV technology, and prestigious protocol handling.</p>
-          </div>
-          <div class="service-overview-card" data-service="musical">
-            <div class="soc-video-box">
-              <video class="soc-video" muted loop playsinline autoplay preload="metadata" poster="videos/posters/musical-night.jpg">
+            <div class="card-video-wrap" data-idx="2">
+              <video class="card-video" muted loop playsinline autoplay preload="auto"
+                poster="videos/posters/musical-night.jpg" data-idx="2">
                 <source src="videos/musical-night.mp4" type="video/mp4" />
               </video>
             </div>
-            <span class="soc-num">03 / EXPERTISE</span>
-            <h3>Musical Nights &amp; Live Events</h3>
-            <p>Electrifying Sunburn concert productions, live musical spectacles, and celebrity artist nights with thunderous acoustics, dynamic laser architecture, and rigorous crowd control.</p>
-          </div>
-          <div class="service-overview-card" data-service="social">
-            <div class="soc-video-box">
-              <video class="soc-video" muted loop playsinline autoplay preload="metadata" poster="videos/posters/sunburn.jpg">
+            <div class="card-video-wrap" data-idx="3">
+              <video class="card-video" muted loop playsinline autoplay preload="auto"
+                poster="videos/posters/sunburn.jpg" data-idx="3">
                 <source src="videos/sunburn.mp4" type="video/mp4" />
               </video>
             </div>
-            <span class="soc-num">04 / EXPERTISE</span>
-            <h3>Social Celebrations</h3>
-            <p>Milestone birthdays, theme anniversaries, and lavish social galas crafted to immerse your loved ones in vibrant celebration, warmth, and lifelong joy.</p>
           </div>
-        </div>
-      </section>
 
-      <!-- SECTION 4: OUR PROJECTS -->
-      <section class="projects" id="projects">
-        <div class="projects-rail" aria-hidden="true">PROJECTS</div>
-        <div class="projects-body">
-          <article class="project-featured">
-            <div class="pf-copy">
-              <p class="eyebrow">01 / SIGNATURE WEDDING</p>
-              <h2>DETAILED WEDDING<br />PROJECT</h2>
-              <div class="pf-meta-row">
-                <p class="pf-type">WEDDING DESIGN &amp; EXECUTION</p>
-                <p class="pf-year">2024</p>
+          <!-- Left and Right Animated Text Lines (rolling from down to up) -->
+          <div class="service-text-columns" aria-hidden="true">
+            <div class="service-col service-col-left">
+              <div class="service-line-item active" data-idx="0">
+                <h2>Wedding Events</h2><span class="dot">.</span>
               </div>
-              <a class="pill" href="#contact">Enquire Now <span aria-hidden="true">›</span></a>
-            </div>
-            <div class="pf-visual">
-              <div class="pf-strips" aria-hidden="true">
-                <img src="images/dc-photos/dsc09606.jpg" alt="Emerald wedding entrance tunnel" />
-                <img src="images/dc-photos/ifs07471.jpg" alt="Grand groom royal entry" />
-                <img src="images/dc-photos/ifs07774.jpg" alt="Majestic golden palace mandap" />
-                <img src="images/dc-photos/ifs07981.jpg" alt="Vedic rose floral mandap" />
-                <img src="images/dc-photos/dsc_5401.jpg" alt="Luxury royal throne reception stage" />
+              <div class="service-line-item" data-idx="1">
+                <h2>Corporate Events</h2><span class="dot">.</span>
               </div>
-              <p class="pf-loc">SILIGURI<br />WEST<br />BENGAL</p>
-            </div>
-          </article>
-
-          <div class="project-rows">
-            <article class="project-row">
-              <span class="num">02</span>
-              <div class="pr-main">
-                <h3>GOVERNMENT PROJECT</h3>
-                <p class="pr-type">STATE CONCLAVE &amp; CEREMONIAL PROTOCOL</p>
-                <p class="pr-desc">High-level official coordination, grand ceremonial staging, security protocol, and public sector governance summits | West Bengal, India</p>
-                <a class="pill" href="#contact">View Details <span aria-hidden="true">›</span></a>
+              <div class="service-line-item" data-idx="2">
+                <h2>Musical Nights</h2><span class="dot">.</span>
               </div>
-              <img class="row-preview" src="images/dc-photos/dsc00280.jpg" alt="Government project" />
-            </article>
-            <article class="project-row">
-              <span class="num">03</span>
-              <div class="pr-main">
-                <h3>SUNBURN CONCERT</h3>
-                <p class="pr-type">LIVE MUSIC FESTIVAL &amp; CONCERT PRODUCTION</p>
-                <p class="pr-desc">High-octane concert staging, artist logistics, massive sound &amp; laser engineering, and crowd management for thousands of fans</p>
-                <a class="pill" href="#contact">View Details <span aria-hidden="true">›</span></a>
-              </div>
-              <img class="row-preview" src="images/dc-photos/ifs07006.jpg" alt="Sunburn concert" />
-            </article>
-            <article class="project-row">
-              <span class="num">04</span>
-              <div class="pr-main">
-                <h3>CORPORATE EVENTS</h3>
-                <p class="pr-type">ANNUAL CONFERENCES &amp; EXECUTIVE SUMMITS</p>
-                <p class="pr-desc">Turnkey executive summits, multi-day leadership symposiums, corporate award nights, and immersive brand showcases</p>
-                <a class="pill" href="#contact">View Details <span aria-hidden="true">›</span></a>
-              </div>
-              <img class="row-preview" src="images/dc-photos/dsc09524.jpg" alt="Corporate events" />
-            </article>
-          </div>
-          <p class="more-projects"><a href="#contact">EXPLORE ALL PROJECTS</a></p>
-        </div>
-      </section>
-
-      <!-- SECTION 5: IMPACT -->
-      <section class="impact" id="impact">
-        <div class="impact-sticky">
-          <div class="center-head impact-head">
-            <h2 class="section-title">Impact<span class="dot">.</span></h2>
-            <p class="section-sub">The Impressions We Create</p>
-          </div>
-          <div class="impact-stage-wrap">
-            <div class="impact-track-container">
-              <div class="impact-strip" id="impact-strip">
-                <article class="icard"><img src="images/dc-photos/ifs07774.jpg" alt="Grand palace mandap" /></article>
-                <article class="icard"><img src="images/dc-photos/ifs07471.jpg" alt="Royal groom entry with cold pyros" /></article>
-                <article class="icard"><img src="images/dc-photos/ifs07006.jpg" alt="Live concert &amp; musical night" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc09524.jpg" alt="Hotel Mechi Crown starlit lawn" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc08698.jpg" alt="Silk draped canopy celebration" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc_5401.jpg" alt="Royal floral reception thrones" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc08740.jpg" alt="Whimsical pastel celebration" /></article>
-                <article class="icard"><img src="images/dc-photos/ifs05887.jpg" alt="Daylight floral entrance arch" /></article>
-                <!-- Duplicate cards for continuous seamless looping marquee -->
-                <article class="icard"><img src="images/dc-photos/ifs07774.jpg" alt="Grand palace mandap" /></article>
-                <article class="icard"><img src="images/dc-photos/ifs07471.jpg" alt="Royal groom entry with cold pyros" /></article>
-                <article class="icard"><img src="images/dc-photos/ifs07006.jpg" alt="Live concert &amp; musical night" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc09524.jpg" alt="Hotel Mechi Crown starlit lawn" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc08698.jpg" alt="Silk draped canopy celebration" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc_5401.jpg" alt="Royal floral reception thrones" /></article>
-                <article class="icard"><img src="images/dc-photos/dsc08740.jpg" alt="Whimsical pastel celebration" /></article>
-                <article class="icard"><img src="images/dc-photos/ifs05887.jpg" alt="Daylight floral entrance arch" /></article>
+              <div class="service-line-item" data-idx="3">
+                <h2>Social Events</h2><span class="dot">.</span>
               </div>
             </div>
-
-            <!-- Overlaid content -->
-            <div class="impact-overlay-content" aria-hidden="false">
-              <div class="impact-lead-quote">
-                <p>We turn <span class="serif-italic">moments</span> into memories that create<br /><span class="serif-italic">lasting</span> impressions.</p>
+            <div class="service-col service-col-right">
+              <div class="service-line-item active" data-idx="0">
+                <h2>&amp; Engagements</h2><span class="dot">.</span>
               </div>
-
-              <div class="impact-stats-cluster">
-                <div class="istat-row">
-                  <div class="odometer-wrap">
-                    <span class="odo-roller" id="odo-people" data-target="1">0</span>
-                    <span class="odo-suffix">M+</span>
-                  </div>
-                  <span class="istat-label">People Served</span>
-                </div>
-                <div class="istat-row">
-                  <div class="odometer-wrap">
-                    <span class="odo-roller" id="odo-interactions" data-target="500">0</span>
-                    <span class="odo-suffix">+</span>
-                  </div>
-                  <span class="istat-label">Events Done</span>
-                </div>
-                <div class="istat-row">
-                  <div class="odometer-wrap">
-                    <span class="odo-roller" id="odo-satisfaction" data-target="100">0</span>
-                    <span class="odo-suffix">%</span>
-                  </div>
-                  <span class="istat-label">Satisfaction</span>
-                </div>
+              <div class="service-line-item" data-idx="1">
+                <h2>&amp; Conferences</h2><span class="dot">.</span>
+              </div>
+              <div class="service-line-item" data-idx="2">
+                <h2>&amp; Live Events</h2><span class="dot">.</span>
+              </div>
+              <div class="service-line-item" data-idx="3">
+                <h2>&amp; Celebrations</h2><span class="dot">.</span>
               </div>
             </div>
           </div>
         </div>
-      </section>
-
-      <!-- PHOTOS: GALLERY BAND (24 DC Event Photos · 3D Fly-Through) -->
-      <section class="gallery-band" aria-label="Gallery">
-        <div class="gallery-scatter">
-          <p class="gallery-logo">dream creations</p>
-          <!-- Wave 1 -->
-          <img class="g1" src="images/dc-photos/dsc00610.jpg" alt="Concert pyrotechnics &amp; stage" decoding="async" />
-          <img class="g2" src="images/dc-photos/dsc00570.jpg" alt="CO2 cryo blast sangeet" decoding="async" />
-          <img class="g3" src="images/dc-photos/dsc08782.jpg" alt="Red velvet VIP lounge setup" decoding="async" />
-          <img class="g4" src="images/dc-photos/dsc00308.jpg" alt="Laser light dance performance" decoding="async" />
-          <img class="g5" src="images/dc-photos/dsc09618.jpg" alt="Grand illuminated entrance pathway" decoding="async" />
-          <img class="g6" src="images/dc-photos/dsc08701.jpg" alt="Outdoor evening banquet dining" decoding="async" />
-          <img class="g7" src="images/dc-photos/ifs05964.jpg" alt="Wedding milestone floral display" decoding="async" />
-          <img class="g8" src="images/dc-photos/dsc00367.jpg" alt="Live crowd celebration" decoding="async" />
-          <!-- Wave 2 -->
-          <img class="g9" src="images/dc-photos/ifs07774.jpg" alt="Royal palace golden mandap" decoding="async" />
-          <img class="g10" src="images/dc-photos/ifs07471.jpg" alt="Grand baraat celebration &amp; sparks" decoding="async" />
-          <img class="g11" src="images/dc-photos/dsc08952.jpg" alt="Luxury banquet hall chandelier setup" decoding="async" />
-          <img class="g12" src="images/dc-photos/dsc08740.jpg" alt="Pastel daytime carnival &amp; haldi" decoding="async" />
-          <img class="g13" src="images/dc-photos/dsc08698.jpg" alt="Draped crimson canopy reception" decoding="async" />
-          <img class="g14" src="images/dc-photos/dsc09524.jpg" alt="Starlit lawn hospitality marquee" decoding="async" />
-          <img class="g15" src="images/dc-photos/ifs07006.jpg" alt="Sunburn-style live music night" decoding="async" />
-          <img class="g16" src="images/dc-photos/ifs07981.jpg" alt="Vedic rose garland wedding stage" decoding="async" />
-          <!-- Wave 3 -->
-          <img class="g17" src="images/dc-photos/dsc_5401.jpg" alt="Royal stage dual thrones floral arch" decoding="async" />
-          <img class="g18" src="images/dc-photos/ifs05887.jpg" alt="Blossom gateway floral welcome" decoding="async" />
-          <img class="g19" src="images/dc-photos/dsc00280.jpg" alt="Intricate architectural mandap carving" decoding="async" />
-          <img class="g20" src="images/dc-photos/dsc08707.jpg" alt="Evening candlelit reception lounge" decoding="async" />
-          <img class="g21" src="images/dc-photos/dsc09583.jpg" alt="Grand resort lawn gala setup" decoding="async" />
-          <img class="g22" src="images/dc-photos/dsc09606.jpg" alt="Portrait wedding floral arch details" decoding="async" />
-          <img class="g23" src="images/dc-photos/ifs07215.jpg" alt="High-energy stage performance lighting" decoding="async" />
-          <img class="g24" src="images/dc-photos/ifs07786.jpg" alt="Warm golden mandala pheras arena" decoding="async" />
-        </div>
-      </section>
-
-      <!-- SECTION 6: CLIENT TESTIMONIALS & CUSTOMER REVIEWS -->
-      <section class="awards-block" id="testimonials">
-        <div class="awards-sticky">
-          <div class="awards-title">
-            <h2 class="aw-left"><span class="aw-sans">FROM THE HEART</span> <span class="aw-serif">of</span></h2>
-            <h2 class="aw-right aw-sans">OUR CLIENTS</h2>
-            <p class="mobile-swipe-hint">← Swipe to read reviews →</p>
-          </div>
-          <div class="awards-stack" aria-label="Customer Reviews">
-            <article class="award-card ac6" style="--c:#df6e65" data-index="0">
-              <div class="award-info">
-                <div class="review-header">
-                  <img class="review-avatar" src="images/reviews/client-ashok.jpg" alt="Ashok Gupta" />
-                  <div>
-                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <span class="award-sub">VERIFIED CLIENT REVIEW</span>
-                  </div>
-                </div>
-                <h3 class="award-title">“Smoothness &amp; Zeal”</h3>
-                <p class="award-event">“A very big thank you to the entire Dream creations team. The event went through with great smoothness and zeal. Loved the way the entire thing was managed and how our headaches were cut in half. Thanks a lot once again!”</p>
-                <div class="testimonial-author">~ ASHOK GUPTA • CLIENT TESTIMONIAL</div>
-              </div>
-            </article>
-            <article class="award-card ac5" style="--c:#e08436" data-index="1">
-              <div class="award-info">
-                <div class="review-header">
-                  <img class="review-avatar" src="images/reviews/client-manoj.jpg" alt="Manoj Beriwal" />
-                  <div>
-                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <span class="award-sub">VERIFIED CLIENT REVIEW</span>
-                  </div>
-                </div>
-                <h3 class="award-title">“Pulled to Another Level”</h3>
-                <p class="award-event">“Thank you Dream Creations. The work done by you and your team phenomenal. You pulled the event to another level. All the guests highly appreciated the work. Thanks a lot. Hope to work with you again.”</p>
-                <div class="testimonial-author">~ MANOJ BERIWAL • CLIENT TESTIMONIAL</div>
-              </div>
-            </article>
-            <article class="award-card ac4" style="--c:#6db875" data-index="2">
-              <div class="award-info">
-                <div class="review-header">
-                  <img class="review-avatar" src="images/reviews/client-prabha.jpg" alt="Prabha Jain" />
-                  <div>
-                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <span class="award-sub">VERIFIED FAMILY CELEBRATION</span>
-                  </div>
-                </div>
-                <h3 class="award-title">“Family Bahot Khush Hue”</h3>
-                <p class="award-event">“Bahut ache se sab hua hamlog sb sabhi family wale bahot khush hue so big thanks to Dream Creations!”</p>
-                <div class="testimonial-author">~ PRABHA JAIN • CLIENT TESTIMONIAL</div>
-              </div>
-            </article>
-            <article class="award-card ac3" style="--c:#3bbba0" data-index="3">
-              <div class="award-info">
-                <div class="review-stars" aria-label="5 out of 5 stars" style="margin-bottom:0.25rem;">★★★★★</div>
-                <span class="award-sub">LIVE MUSIC PRODUCTION</span>
-                <h3 class="award-title">“World-Class Staging”</h3>
-                <p class="award-event">“Executing a massive live Sunburn concert requires immense discipline and world-class stage production. Dream Creations delivered pure electricity, acoustic perfection, and total crowd safety.”</p>
-                <div class="testimonial-author">SUNBURN FESTIVAL PRODUCTION TEAM</div>
-              </div>
-            </article>
-            <article class="award-card ac2" style="--c:#e67e22" data-index="4">
-              <div class="award-info">
-                <div class="review-stars" aria-label="5 out of 5 stars" style="margin-bottom:0.25rem;">★★★★★</div>
-                <span class="award-sub">ROYAL DESTINATION WEDDING</span>
-                <h3 class="award-title">“Breathtaking Grandeur”</h3>
-                <p class="award-event">“From our Baraat entry with sparkling fireworks to the 40ft royal golden mandap, Dream Creations made our wedding an absolute fairytale. Every single guest was treated like royalty.”</p>
-                <div class="testimonial-author">#DIPANSHUkiDIVYANI • ROYAL PALACE WEDDING</div>
-              </div>
-            </article>
-            <article class="award-card ac1" style="--c:#9b6df0" data-index="5">
-              <div class="award-info">
-                <div class="review-stars" aria-label="5 out of 5 stars" style="margin-bottom:0.25rem;">★★★★★</div>
-                <span class="award-sub">BESPOKE ENGAGEMENT GALA</span>
-                <h3 class="award-title">“Unmatched Heart &amp; Artistry”</h3>
-                <p class="award-event">“They took our vision and transformed it into a vibrant, emotional spectacle. The acoustic precision, floral architecture, and warmth of their coordinators made our special night truly timeless.”</p>
-                <div class="testimonial-author">#DHIRAJxAYOSHEE • SILIGURI CELEBRATION</div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 7: OUR PARTNERS IN SUCCESS (BRAND LOGOS) -->
-      <section class="trusted" id="venues">
-        <div class="center-head">
-          <p class="eyebrow" style="letter-spacing:0.22em;text-transform:uppercase;font-size:11px;color:#fae082;margin-bottom:0.5rem;">
-            TRUSTED COLLABORATIONS
-          </p>
-          <h2 class="section-title">Our Partners in Success<span class="dot">.</span></h2>
-          <p class="section-sub">Premier Hospitality Brands, Royal Palaces &amp; Destination Venues Across North Bengal</p>
-        </div>
-
-        <div class="partners-logo-grid" aria-label="Our Partners in Success">
-          <div class="partner-card">
-            <img class="logo-gold-lift" src="images/partners/partner-01-hmc.png" alt="Hotel Mechi Crown Logo" loading="lazy" />
-            <span class="partner-name">Hotel Mechi Crown</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-lift" src="images/partners/partner-02-ba.png" alt="Barsana Hotel &amp; Resort Logo" loading="lazy" />
-            <span class="partner-name">Barsana Hotel &amp; Resort</span>
-          </div>
-          <div class="partner-card">
-            <img src="images/partners/partner-03.png" alt="Hotel Silver Orchid Logo" loading="lazy" />
-            <span class="partner-name">Hotel Silver Orchid</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-lift" src="images/partners/partner-04-mayfair.png" alt="Mayfair Tea Resort Siliguri Logo" loading="lazy" />
-            <span class="partner-name">Mayfair Tea Resort</span>
-          </div>
-          <div class="partner-card">
-            <img src="images/partners/partner-05.png" alt="Uttar Banga Marwari Palace Logo" loading="lazy" />
-            <span class="partner-name">Uttar Banga Marwari Palace</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-invert" src="images/partners/partner-06-sarovar.png" alt="Royal Sarovar Portico Siliguri Logo" loading="lazy" />
-            <span class="partner-name">Royal Sarovar Portico</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-invert" src="images/partners/partner-07-cindrella.gif" alt="The Cindrella Hotel Logo" loading="lazy" />
-            <span class="partner-name">The Cindrella Hotel</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-outline-boost" src="images/partners/partner-08-logo.png" alt="The Four Vedas Logo" loading="lazy" />
-            <span class="partner-name">The Four Vedas</span>
-          </div>
-          <div class="partner-card">
-            <img src="images/partners/partner-09-lemontree.png" alt="Lemon Tree Hotels Logo" loading="lazy" />
-            <span class="partner-name">Lemon Tree Hotels</span>
-          </div>
-          <div class="partner-card">
-            <img src="images/partners/partner-10.png" alt="Hotel Dreamland Lataguri Logo" loading="lazy" />
-            <span class="partner-name">Hotel Dreamland</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-gold-lift" src="images/partners/partner-11-logo1.png" alt="Hotel Saffron Crest Logo" loading="lazy" />
-            <span class="partner-name">Hotel Saffron Crest</span>
-          </div>
-          <div class="partner-card">
-            <img src="images/partners/partner-12.png" alt="Radha Bari Jain Bhawan Logo" loading="lazy" />
-            <span class="partner-name">Radha Bari Jain Bhawan</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-outline-boost" src="images/partners/partner-13-mittal.png" alt="Mittal Garden Logo" loading="lazy" />
-            <span class="partner-name">Mittal Garden</span>
-          </div>
-          <div class="partner-card">
-            <img class="logo-gold-lift" src="images/partners/partner-14-sagar.png" alt="Hotel Sagar Residency Logo" loading="lazy" />
-            <span class="partner-name">Hotel Sagar Residency</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 8: EVENT DESIGN & EXECUTION -->
-      <section class="process" id="process">
-        <div class="center-head">
-          <h2 class="section-title">Event Design &amp; Execution<span class="dot">.</span></h2>
-        </div>
-        <p class="process-lead">
-          We are a team of experienced wedding planners and creative professionals who bring together the expertise, vision, and execution needed to create seamless, stress-free, and impactful wedding experiences. From meticulous planning to flawless execution, we transform your vision into extraordinary celebrations, crafted with precision, creativity, and care.
-        </p>
-        <p class="process-steps" aria-label="Imagine, plan, celebrate">
-          <span>IMAGINE</span><i></i><span>PLAN</span><i></i><span>CELEBRATE</span>
-        </p>
-        <p class="process-cta">
-          <a class="pill" href="#contact">Get In Touch</a>
-        </p>
-      </section>
-
-      <!-- SECTION: FAQs -->
-      <section class="faqs-section" id="faqs">
-        <div class="center-head">
-          <p class="eyebrow" style="letter-spacing:0.2em;text-transform:uppercase;font-size:11px;color:#fae082;margin-bottom:0.5rem;">
-            ANSWERS • DREAM CREATIONS
-          </p>
-          <h2 class="section-title">Frequently Asked Questions<span class="dot">.</span></h2>
-          <p class="section-sub">Everything You Wanted to Ask, Answered Honestly</p>
-        </div>
-        <div class="faqs-grid">
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span class="faq-q-text"><span class="faq-num">01</span><span>What is the typical cost of a wedding planner in Siliguri?</span></span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Costs vary based on scale and services. We offer customised packages tailored to your vision, guest count, and venue — whether you are planning an intimate gathering or a grand royal wedding, get in touch for a personalised quote.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span class="faq-q-text"><span class="faq-num">02</span><span>What exactly do you handle as an event planner?</span></span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Short answer: everything you don’t want to stress about. As an event planner in Siliguri, we take care of planning, design, vendors, coordination, and execution. From the first idea to the final wrap-up, you won’t have to chase ten different people to get things done.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span class="faq-q-text"><span class="faq-num">03</span><span>Do you offer decoration-only services?</span></span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Yes, we provide full décor services as wedding decorators — from floral installations and themed mandap stage design to architectural lighting and tablescapes that feel bespoke rather than copy-paste templates.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span class="faq-q-text"><span class="faq-num">04</span><span>Can you plan an engagement or corporate event on short notice?</span></span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Absolutely. Our experienced team can execute elegant events even with tight timelines, drawing on our exclusive network of trusted hospitality venues, sound/lighting engineers, and décor craftsmen.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" type="button">
-              <span class="faq-q-text"><span class="faq-num">05</span><span>Can you plan destination weddings and Bengali weddings?</span></span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Yes — destination weddings across North Bengal, Darjeeling, Sikkim, Dooars, and Nepal are our specialty, alongside deep cultural mastery of traditional Bengali weddings (including nuances like Subho Drishti) and Vedic ceremonies.</p>
-            </div>
-          </div>
-        </div>
-        <div style="text-align:center;margin-top:2.5rem;">
-          <a href="faqs.html" class="pill" style="color:#fae082;border-color:rgba(212,175,55,0.55);">
-            Explore All 15 FAQs →
-          </a>
-        </div>
-      </section>
-
-      <!-- SECTION: BLOGS & JOURNAL -->
-      <section class="blogs-section" id="blogs">
-        <div class="center-head">
-          <h2 class="section-title">Latest Stories &amp; Insights<span class="dot">.</span></h2>
-          <p class="section-sub">From The Dream Creations Journal</p>
-        </div>
-        <div class="blogs-grid">
-          <article class="blog-card">
-            <img class="blog-thumb" src="images/dc-photos/ifs07774.jpg" alt="Palace Mandap Celebration" />
-            <div class="blog-body">
-              <span class="blog-tag">Wedding Trends • 2024</span>
-              <h3 class="blog-title">Designing Royal Palace Mandaps in Siliguri</h3>
-              <p class="blog-desc">How we blend Vedic floral artistry, golden architectural arches, and ambient illumination to create timeless wedding moments.</p>
-              <a class="blog-link" href="#contact">Read Story <span>→</span></a>
-            </div>
-          </article>
-          <article class="blog-card">
-            <img class="blog-thumb" src="images/dc-photos/ifs07006.jpg" alt="Sunburn Concert" />
-            <div class="blog-body">
-              <span class="blog-tag">Live Production • 2024</span>
-              <h3 class="blog-title">Producing The Sunburn Music Festival</h3>
-              <p class="blog-desc">Behind the scenes of thunderous sound engineering, dynamic laser mapping, and seamless crowd safety for thousands of music lovers.</p>
-              <a class="blog-link" href="#contact">Read Story <span>→</span></a>
-            </div>
-          </article>
-          <article class="blog-card">
-            <img class="blog-thumb" src="images/dc-photos/dsc00280.jpg" alt="State Conclave" />
-            <div class="blog-body">
-              <span class="blog-tag">State &amp; Protocol • 2024</span>
-              <h3 class="blog-title">Protocol &amp; Precision in Government Summits</h3>
-              <p class="blog-desc">Executing high-stakes official conclaves and ceremonial state events with clockwork precision and prestigious dignitary hospitality.</p>
-              <a class="blog-link" href="#contact">Read Story <span>→</span></a>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <!-- SECTION 9: CTA (CONTACT / ENQUIRY FORM) -->
-    <footer class="footer" id="contact">
-      <div class="footer-grid">
-        <div class="footer-left">
-          <div class="footer-group">
-            <p class="footer-eyebrow">DETAILS • GET IN TOUCH</p>
-            <h3>Contact us!</h3>
-            <div class="contact-channels">
-              <a class="contact-pill" href="mailto:dreamcreations511@gmail.com">
-                <span class="cp-icon" aria-hidden="true">✉</span>
-                <span class="cp-text">
-                  <span class="cp-label">MAIL US</span>
-                  <span class="cp-val">dreamcreations511@gmail.com</span>
-                </span>
-              </a>
-              <a class="contact-pill" href="tel:+919144191442">
-                <span class="cp-icon" aria-hidden="true">📞</span>
-                <span class="cp-text">
-                  <span class="cp-label">CALL DIRECT</span>
-                  <span class="cp-val">+91 91441 91442</span>
-                </span>
-              </a>
-              <a class="contact-pill cp-whatsapp" href="https://wa.me/919144191442" target="_blank" rel="noopener">
-                <span class="cp-icon" aria-hidden="true">💬</span>
-                <span class="cp-text">
-                  <span class="cp-label">WHATSAPP CHAT</span>
-                  <span class="cp-val">+91 91441 91442</span>
-                </span>
-              </a>
-            </div>
-          </div>
-
-          <div class="footer-group">
-            <p class="footer-eyebrow">CONNECT &amp; STUDIO</p>
-            <div class="social-tag-row">
-              <a class="social-tag" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram ↗</a>
-              <a class="social-tag" href="mailto:dreamcreations511@gmail.com" aria-label="Email">Email Us</a>
-              <a class="social-tag" href="https://wa.me/919144191442" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
-            </div>
-            <div class="address-card">
-              <p class="addr-tag">SILIGURI HEAD OFFICE</p>
-              <p class="addr-text">1st Floor, Manjushree Complex, Pranami Mandir Rd, Ward 40, Haidar Para, Siliguri, West Bengal 734001</p>
-            </div>
-          </div>
-        </div>
-
-        <form class="contact-form">
-          <h3 class="form-title">Enquiry Form</h3>
-          <p class="form-sub">Tell us about your upcoming celebration</p>
-          <label>Name<input name="name" placeholder="Enter your full name here" required /></label>
-          <label>Phone Number<input name="phone" placeholder="+91 91441 91442" required /></label>
-          <label>Email<input name="email" type="email" placeholder="dreamcreations511@gmail.com" required /></label>
-          <label>Message<textarea name="message" placeholder="Tell us your event date, location, and vision..."></textarea></label>
-          <button class="pill" type="submit">Submit Enquiry ✦</button>
-        </form>
       </div>
-    </footer>
 
-    <!-- SECTION 10: GRAND FINALE CURTAIN CLOSER -->
-    <div class="closer" id="closer">
-      <div class="closer-sticky">
-        <div class="closer-backdrop" aria-hidden="true">
-          <p class="cb-eyebrow">ESTD 2020 • SILIGURI • NORTH BENGAL</p>
-          <p class="cb-tagline">Imagine. Plan. Celebrate.</p>
+      <!-- Comprehensive Services Grid -->
+      <div class="services-overview-grid">
+        <div class="service-overview-card" data-service="wedding">
+          <div class="soc-video-box">
+            <video class="soc-video" muted loop playsinline autoplay preload="metadata"
+              poster="videos/posters/wedding.jpg">
+              <source src="videos/wedding.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <span class="soc-num">01 / EXPERTISE</span>
+          <h3>
+            <span class="soc-title-main">Wedding Events &amp;</span>
+            <span class="soc-title-accent">Engagements</span>
+          </h3>
+          <p>From grand destination weddings to bespoke engagements, we curate magical settings, royal floral mandaps,
+            and seamless guest hospitality crafted with emotion and grandeur.</p>
         </div>
-        <div class="red-split" id="red-split" aria-label="Dream Creations: Turning Your Dreams Into Memorable Events" aria-hidden="false">
-          <div class="half left">
-            <div class="split-lines">
-              <div class="curtain-logo-half left-half">
-                <img src="logo/dream-creations-logo.png" alt="Dream Creations" />
+        <div class="service-overview-card" data-service="corporate">
+          <div class="soc-video-box">
+            <video class="soc-video" muted loop playsinline autoplay preload="metadata"
+              poster="videos/posters/live-events-celebrations.jpg">
+              <source src="videos/live-events-celebrations.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <span class="soc-num">02 / EXPERTISE</span>
+          <h3>
+            <span class="soc-title-main">Corporate Events &amp;</span>
+            <span class="soc-title-accent">Conferences</span>
+          </h3>
+          <p>High-stakes executive summits, annual symposiums, and brand launches planned with clockwork precision,
+            cutting-edge AV technology, and prestigious protocol handling.</p>
+        </div>
+        <div class="service-overview-card" data-service="musical">
+          <div class="soc-video-box">
+            <video class="soc-video" muted loop playsinline autoplay preload="metadata"
+              poster="videos/posters/musical-night.jpg">
+              <source src="videos/musical-night.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <span class="soc-num">03 / EXPERTISE</span>
+          <h3>
+            <span class="soc-title-main">Musical Nights &amp;</span>
+            <span class="soc-title-accent">Live Events</span>
+          </h3>
+          <p>Electrifying Sunburn concert productions, live musical spectacles, and celebrity artist nights with
+            thunderous acoustics, dynamic laser architecture, and rigorous crowd control.</p>
+        </div>
+        <div class="service-overview-card" data-service="social">
+          <div class="soc-video-box">
+            <video class="soc-video" muted loop playsinline autoplay preload="metadata"
+              poster="videos/posters/sunburn.jpg">
+              <source src="videos/sunburn.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <span class="soc-num">04 / EXPERTISE</span>
+          <h3>
+            <span class="soc-title-main">Social</span>
+            <span class="soc-title-accent">Celebrations</span>
+          </h3>
+          <p>Milestone birthdays, theme anniversaries, and lavish social galas crafted to immerse your loved ones in
+            vibrant celebration, warmth, and lifelong joy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: OUR PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="projects-rail" aria-hidden="true">PROJECTS</div>
+      <div class="projects-body">
+        <article class="project-featured">
+          <div class="pf-copy">
+            <p class="eyebrow">01 / SIGNATURE WEDDING</p>
+            <h2>DETAILED WEDDING<br />PROJECT</h2>
+            <div class="pf-meta-row">
+              <p class="pf-type">WEDDING DESIGN &amp; EXECUTION</p>
+              <p class="pf-year">2024</p>
+            </div>
+            <a class="pill" href="#contact">Enquire Now <span aria-hidden="true">›</span></a>
+          </div>
+          <div class="pf-visual">
+            <div class="pf-strips" aria-hidden="true">
+              <img src="images/dc-photos/dsc09606.jpg" alt="Emerald wedding entrance tunnel" />
+              <img src="images/dc-photos/ifs07471.jpg" alt="Grand groom royal entry" />
+              <img src="images/dc-photos/ifs07774.jpg" alt="Majestic golden palace mandap" />
+              <img src="images/dc-photos/ifs07981.jpg" alt="Vedic rose floral mandap" />
+              <img src="images/dc-photos/dsc_5401.jpg" alt="Luxury royal throne reception stage" />
+            </div>
+            <p class="pf-loc">SILIGURI<br />WEST<br />BENGAL</p>
+          </div>
+        </article>
+
+        <div class="project-rows">
+          <article class="project-row">
+            <span class="num">02</span>
+            <div class="pr-main">
+              <h3>GOVERNMENT PROJECT</h3>
+              <p class="pr-type">STATE CONCLAVE &amp; CEREMONIAL PROTOCOL</p>
+              <p class="pr-desc">High-level official coordination, grand ceremonial staging, security protocol, and
+                public sector governance summits | West Bengal, India</p>
+              <a class="pill" href="#contact">View Details <span aria-hidden="true">›</span></a>
+            </div>
+            <img class="row-preview" src="images/dc-photos/dsc00280.jpg" alt="Government project" />
+          </article>
+          <article class="project-row">
+            <span class="num">03</span>
+            <div class="pr-main">
+              <h3>SUNBURN CONCERT</h3>
+              <p class="pr-type">LIVE MUSIC FESTIVAL &amp; CONCERT PRODUCTION</p>
+              <p class="pr-desc">High-octane concert staging, artist logistics, massive sound &amp; laser engineering,
+                and crowd management for thousands of fans</p>
+              <a class="pill" href="#contact">View Details <span aria-hidden="true">›</span></a>
+            </div>
+            <img class="row-preview" src="images/dc-photos/ifs07006.jpg" alt="Sunburn concert" />
+          </article>
+          <article class="project-row">
+            <span class="num">04</span>
+            <div class="pr-main">
+              <h3>CORPORATE EVENTS</h3>
+              <p class="pr-type">ANNUAL CONFERENCES &amp; EXECUTIVE SUMMITS</p>
+              <p class="pr-desc">Turnkey executive summits, multi-day leadership symposiums, corporate award nights, and
+                immersive brand showcases</p>
+              <a class="pill" href="#contact">View Details <span aria-hidden="true">›</span></a>
+            </div>
+            <img class="row-preview" src="images/dc-photos/dsc09524.jpg" alt="Corporate events" />
+          </article>
+        </div>
+        <p class="more-projects"><a href="#contact">EXPLORE ALL PROJECTS</a></p>
+      </div>
+    </section>
+
+    <!-- SECTION 5: IMPACT -->
+    <section class="impact" id="impact">
+      <div class="impact-sticky">
+        <div class="center-head impact-head">
+          <h2 class="section-title">Impact<span class="dot">.</span></h2>
+          <p class="section-sub">The Impressions We Create</p>
+        </div>
+        <div class="impact-stage-wrap">
+          <div class="impact-track-container">
+            <div class="impact-strip" id="impact-strip">
+              <article class="icard"><img src="images/dc-photos/ifs07774.jpg" alt="Grand palace mandap" /></article>
+              <article class="icard"><img src="images/dc-photos/ifs07471.jpg" alt="Royal groom entry with cold pyros" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/ifs07006.jpg" alt="Live concert &amp; musical night" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc09524.jpg" alt="Hotel Mechi Crown starlit lawn" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc08698.jpg" alt="Silk draped canopy celebration" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc_5401.jpg" alt="Royal floral reception thrones" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc08740.jpg" alt="Whimsical pastel celebration" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/ifs05887.jpg" alt="Daylight floral entrance arch" />
+              </article>
+              <!-- Duplicate cards for continuous seamless looping marquee -->
+              <article class="icard"><img src="images/dc-photos/ifs07774.jpg" alt="Grand palace mandap" /></article>
+              <article class="icard"><img src="images/dc-photos/ifs07471.jpg" alt="Royal groom entry with cold pyros" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/ifs07006.jpg" alt="Live concert &amp; musical night" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc09524.jpg" alt="Hotel Mechi Crown starlit lawn" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc08698.jpg" alt="Silk draped canopy celebration" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc_5401.jpg" alt="Royal floral reception thrones" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/dsc08740.jpg" alt="Whimsical pastel celebration" />
+              </article>
+              <article class="icard"><img src="images/dc-photos/ifs05887.jpg" alt="Daylight floral entrance arch" />
+              </article>
+            </div>
+          </div>
+
+          <!-- Overlaid content -->
+          <div class="impact-overlay-content" aria-hidden="false">
+            <div class="impact-lead-quote">
+              <p>We turn <span class="serif-italic">moments</span> into memories that create<br /><span
+                  class="serif-italic">lasting</span> impressions.</p>
+            </div>
+
+            <div class="impact-stats-cluster">
+              <div class="istat-row">
+                <div class="odometer-wrap">
+                  <span class="odo-roller" id="odo-people" data-target="1">0</span>
+                  <span class="odo-suffix">M+</span>
+                </div>
+                <span class="istat-label">People Served</span>
+              </div>
+              <div class="istat-row">
+                <div class="odometer-wrap">
+                  <span class="odo-roller" id="odo-interactions" data-target="500">0</span>
+                  <span class="odo-suffix">+</span>
+                </div>
+                <span class="istat-label">Events Done</span>
+              </div>
+              <div class="istat-row">
+                <div class="odometer-wrap">
+                  <span class="odo-roller" id="odo-satisfaction" data-target="100">0</span>
+                  <span class="odo-suffix">%</span>
+                </div>
+                <span class="istat-label">Satisfaction</span>
               </div>
             </div>
           </div>
-          <div class="half right">
-            <div class="split-lines">
-              <div class="curtain-logo-half right-half">
-                <img src="logo/dream-creations-logo.png" alt="Dream Creations" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOS: GALLERY BAND (24 DC Event Photos · 3D Fly-Through) -->
+    <section class="gallery-band" aria-label="Gallery">
+      <div class="gallery-scatter">
+        <p class="gallery-logo">dream creations</p>
+        <!-- Wave 1 -->
+        <img class="g1" src="images/dc-photos/dsc00610.jpg" alt="Concert pyrotechnics &amp; stage" decoding="async" />
+        <img class="g2" src="images/dc-photos/dsc00570.jpg" alt="CO2 cryo blast sangeet" decoding="async" />
+        <img class="g3" src="images/dc-photos/dsc08782.jpg" alt="Red velvet VIP lounge setup" decoding="async" />
+        <img class="g4" src="images/dc-photos/dsc00308.jpg" alt="Laser light dance performance" decoding="async" />
+        <img class="g5" src="images/dc-photos/dsc09618.jpg" alt="Grand illuminated entrance pathway" decoding="async" />
+        <img class="g6" src="images/dc-photos/dsc08701.jpg" alt="Outdoor evening banquet dining" decoding="async" />
+        <img class="g7" src="images/dc-photos/ifs05964.jpg" alt="Wedding milestone floral display" decoding="async" />
+        <img class="g8" src="images/dc-photos/dsc00367.jpg" alt="Live crowd celebration" decoding="async" />
+        <!-- Wave 2 -->
+        <img class="g9" src="images/dc-photos/ifs07774.jpg" alt="Royal palace golden mandap" decoding="async" />
+        <img class="g10" src="images/dc-photos/ifs07471.jpg" alt="Grand baraat celebration &amp; sparks"
+          decoding="async" />
+        <img class="g11" src="images/dc-photos/dsc08952.jpg" alt="Luxury banquet hall chandelier setup"
+          decoding="async" />
+        <img class="g12" src="images/dc-photos/dsc08740.jpg" alt="Pastel daytime carnival &amp; haldi"
+          decoding="async" />
+        <img class="g13" src="images/dc-photos/dsc08698.jpg" alt="Draped crimson canopy reception" decoding="async" />
+        <img class="g14" src="images/dc-photos/dsc09524.jpg" alt="Starlit lawn hospitality marquee" decoding="async" />
+        <img class="g15" src="images/dc-photos/ifs07006.jpg" alt="Sunburn-style live music night" decoding="async" />
+        <img class="g16" src="images/dc-photos/ifs07981.jpg" alt="Vedic rose garland wedding stage" decoding="async" />
+        <!-- Wave 3 -->
+        <img class="g17" src="images/dc-photos/dsc_5401.jpg" alt="Royal stage dual thrones floral arch"
+          decoding="async" />
+        <img class="g18" src="images/dc-photos/ifs05887.jpg" alt="Blossom gateway floral welcome" decoding="async" />
+        <img class="g19" src="images/dc-photos/dsc00280.jpg" alt="Intricate architectural mandap carving"
+          decoding="async" />
+        <img class="g20" src="images/dc-photos/dsc08707.jpg" alt="Evening candlelit reception lounge"
+          decoding="async" />
+        <img class="g21" src="images/dc-photos/dsc09583.jpg" alt="Grand resort lawn gala setup" decoding="async" />
+        <img class="g22" src="images/dc-photos/dsc09606.jpg" alt="Portrait wedding floral arch details"
+          decoding="async" />
+        <img class="g23" src="images/dc-photos/ifs07215.jpg" alt="High-energy stage performance lighting"
+          decoding="async" />
+        <img class="g24" src="images/dc-photos/ifs07786.jpg" alt="Warm golden mandala pheras arena" decoding="async" />
+      </div>
+    </section>
+
+    <!-- SECTION 6: CLIENT TESTIMONIALS & CUSTOMER REVIEWS -->
+    <section class="awards-block" id="testimonials">
+      <div class="awards-sticky">
+        <div class="awards-title">
+          <h2 class="aw-left"><span class="aw-sans">FROM THE HEART</span> <span class="aw-serif">of</span></h2>
+          <h2 class="aw-right aw-sans">OUR CLIENTS</h2>
+          <p class="mobile-swipe-hint">← Swipe to read reviews →</p>
+        </div>
+        <div class="awards-stack" aria-label="Customer Reviews">
+          <article class="award-card ac6" style="--c:#df6e65" data-index="0">
+            <div class="award-info">
+              <div class="review-header">
+                <img class="review-avatar" src="images/reviews/client-ashok.jpg" alt="Ashok Gupta" />
+                <div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="award-sub">VERIFIED CLIENT REVIEW</span>
+                </div>
               </div>
+              <h3 class="award-title">“Smoothness &amp; Zeal”</h3>
+              <p class="award-event">“A very big thank you to the entire Dream creations team. The event went through
+                with great smoothness and zeal. Loved the way the entire thing was managed and how our headaches were
+                cut in half. Thanks a lot once again!”</p>
+              <div class="testimonial-author">~ ASHOK GUPTA • CLIENT TESTIMONIAL</div>
             </div>
+          </article>
+          <article class="award-card ac5" style="--c:#e08436" data-index="1">
+            <div class="award-info">
+              <div class="review-header">
+                <img class="review-avatar" src="images/reviews/client-manoj.jpg" alt="Manoj Beriwal" />
+                <div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="award-sub">VERIFIED CLIENT REVIEW</span>
+                </div>
+              </div>
+              <h3 class="award-title">“Pulled to Another Level”</h3>
+              <p class="award-event">“Thank you Dream Creations. The work done by you and your team phenomenal. You
+                pulled the event to another level. All the guests highly appreciated the work. Thanks a lot. Hope to
+                work with you again.”</p>
+              <div class="testimonial-author">~ MANOJ BERIWAL • CLIENT TESTIMONIAL</div>
+            </div>
+          </article>
+          <article class="award-card ac4" style="--c:#6db875" data-index="2">
+            <div class="award-info">
+              <div class="review-header">
+                <img class="review-avatar" src="images/reviews/client-prabha.jpg" alt="Prabha Jain" />
+                <div>
+                  <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="award-sub">VERIFIED FAMILY CELEBRATION</span>
+                </div>
+              </div>
+              <h3 class="award-title">“Family Bahot Khush Hue”</h3>
+              <p class="award-event">“Bahut ache se sab hua hamlog sb sabhi family wale bahot khush hue so big thanks to
+                Dream Creations!”</p>
+              <div class="testimonial-author">~ PRABHA JAIN • CLIENT TESTIMONIAL</div>
+            </div>
+          </article>
+          <article class="award-card ac3" style="--c:#3bbba0" data-index="3">
+            <div class="award-info">
+              <div class="review-stars" aria-label="5 out of 5 stars" style="margin-bottom:0.25rem;">★★★★★</div>
+              <span class="award-sub">LIVE MUSIC PRODUCTION</span>
+              <h3 class="award-title">“World-Class Staging”</h3>
+              <p class="award-event">“Executing a massive live Sunburn concert requires immense discipline and
+                world-class stage production. Dream Creations delivered pure electricity, acoustic perfection, and total
+                crowd safety.”</p>
+              <div class="testimonial-author">SUNBURN FESTIVAL PRODUCTION TEAM</div>
+            </div>
+          </article>
+          <article class="award-card ac2" style="--c:#e67e22" data-index="4">
+            <div class="award-info">
+              <div class="review-stars" aria-label="5 out of 5 stars" style="margin-bottom:0.25rem;">★★★★★</div>
+              <span class="award-sub">ROYAL DESTINATION WEDDING</span>
+              <h3 class="award-title">“Breathtaking Grandeur”</h3>
+              <p class="award-event">“From our Baraat entry with sparkling fireworks to the 40ft royal golden mandap,
+                Dream Creations made our wedding an absolute fairytale. Every single guest was treated like royalty.”
+              </p>
+              <div class="testimonial-author">#DIPANSHUkiDIVYANI • ROYAL PALACE WEDDING</div>
+            </div>
+          </article>
+          <article class="award-card ac1" style="--c:#9b6df0" data-index="5">
+            <div class="award-info">
+              <div class="review-stars" aria-label="5 out of 5 stars" style="margin-bottom:0.25rem;">★★★★★</div>
+              <span class="award-sub">BESPOKE ENGAGEMENT GALA</span>
+              <h3 class="award-title">“Unmatched Heart &amp; Artistry”</h3>
+              <p class="award-event">“They took our vision and transformed it into a vibrant, emotional spectacle. The
+                acoustic precision, floral architecture, and warmth of their coordinators made our special night truly
+                timeless.”</p>
+              <div class="testimonial-author">#DHIRAJxAYOSHEE • SILIGURI CELEBRATION</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: OUR PARTNERS IN SUCCESS (BRAND LOGOS) -->
+    <section class="trusted" id="venues">
+      <div class="center-head">
+        <p class="eyebrow"
+          style="letter-spacing:0.22em;text-transform:uppercase;font-size:11px;color:#fae082;margin-bottom:0.5rem;">
+          TRUSTED COLLABORATIONS
+        </p>
+        <h2 class="section-title">Our Partners in Success<span class="dot">.</span></h2>
+        <p class="section-sub">Premier Hospitality Brands, Royal Palaces &amp; Destination Venues Across North Bengal
+        </p>
+      </div>
+
+      <div class="partners-logo-grid" aria-label="Our Partners in Success">
+        <div class="partner-card">
+          <img class="logo-gold-lift" src="images/partners/partner-01-hmc.png" alt="Hotel Mechi Crown Logo"
+            loading="lazy" />
+          <span class="partner-name">Hotel Mechi Crown</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-lift" src="images/partners/partner-02-ba.png" alt="Barsana Hotel &amp; Resort Logo"
+            loading="lazy" />
+          <span class="partner-name">Barsana Hotel &amp; Resort</span>
+        </div>
+        <div class="partner-card">
+          <img src="images/partners/partner-03.png" alt="Hotel Silver Orchid Logo" loading="lazy" />
+          <span class="partner-name">Hotel Silver Orchid</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-lift" src="images/partners/partner-04-mayfair.png" alt="Mayfair Tea Resort Siliguri Logo"
+            loading="lazy" />
+          <span class="partner-name">Mayfair Tea Resort</span>
+        </div>
+        <div class="partner-card">
+          <img src="images/partners/partner-05.png" alt="Uttar Banga Marwari Palace Logo" loading="lazy" />
+          <span class="partner-name">Uttar Banga Marwari Palace</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-invert" src="images/partners/partner-06-sarovar.png"
+            alt="Royal Sarovar Portico Siliguri Logo" loading="lazy" />
+          <span class="partner-name">Royal Sarovar Portico</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-invert" src="images/partners/partner-07-cindrella.gif" alt="The Cindrella Hotel Logo"
+            loading="lazy" />
+          <span class="partner-name">The Cindrella Hotel</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-outline-boost" src="images/partners/partner-08-logo.png" alt="The Four Vedas Logo"
+            loading="lazy" />
+          <span class="partner-name">The Four Vedas</span>
+        </div>
+        <div class="partner-card">
+          <img src="images/partners/partner-09-lemontree.png" alt="Lemon Tree Hotels Logo" loading="lazy" />
+          <span class="partner-name">Lemon Tree Hotels</span>
+        </div>
+        <div class="partner-card">
+          <img src="images/partners/partner-10.png" alt="Hotel Dreamland Lataguri Logo" loading="lazy" />
+          <span class="partner-name">Hotel Dreamland</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-gold-lift" src="images/partners/partner-11-logo1.png" alt="Hotel Saffron Crest Logo"
+            loading="lazy" />
+          <span class="partner-name">Hotel Saffron Crest</span>
+        </div>
+        <div class="partner-card">
+          <img src="images/partners/partner-12.png" alt="Radha Bari Jain Bhawan Logo" loading="lazy" />
+          <span class="partner-name">Radha Bari Jain Bhawan</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-outline-boost" src="images/partners/partner-13-mittal.png" alt="Mittal Garden Logo"
+            loading="lazy" />
+          <span class="partner-name">Mittal Garden</span>
+        </div>
+        <div class="partner-card">
+          <img class="logo-gold-lift" src="images/partners/partner-14-sagar.png" alt="Hotel Sagar Residency Logo"
+            loading="lazy" />
+          <span class="partner-name">Hotel Sagar Residency</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: EVENT DESIGN & EXECUTION -->
+    <section class="process" id="process">
+      <div class="center-head">
+        <h2 class="section-title">Event Design &amp; Execution<span class="dot">.</span></h2>
+      </div>
+      <p class="process-lead">
+        We are a team of experienced wedding planners and creative professionals who bring together the expertise,
+        vision, and execution needed to create seamless, stress-free, and impactful wedding experiences. From meticulous
+        planning to flawless execution, we transform your vision into extraordinary celebrations, crafted with
+        precision, creativity, and care.
+      </p>
+      <p class="process-steps" aria-label="Imagine, plan, celebrate">
+        <span>IMAGINE</span><i></i><span>PLAN</span><i></i><span>CELEBRATE</span>
+      </p>
+      <p class="process-cta">
+        <a class="pill" href="#contact">Get In Touch</a>
+      </p>
+    </section>
+
+    <!-- SECTION: FAQs -->
+    <section class="faqs-section" id="faqs">
+      <div class="center-head">
+        <p class="eyebrow"
+          style="letter-spacing:0.2em;text-transform:uppercase;font-size:11px;color:#fae082;margin-bottom:0.5rem;">
+          ANSWERS • DREAM CREATIONS
+        </p>
+        <h2 class="section-title">Frequently Asked Questions<span class="dot">.</span></h2>
+        <p class="section-sub">Everything You Wanted to Ask, Answered Honestly</p>
+      </div>
+      <div class="faqs-grid">
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-q-text"><span class="faq-num">01</span><span>What is the typical cost of a wedding planner
+                in Siliguri?</span></span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Costs vary based on scale and services. We offer customised packages tailored to your vision, guest
+              count, and venue — whether you are planning an intimate gathering or a grand royal wedding, get in touch
+              for a personalised quote.</p>
           </div>
-          <div class="curtain-center-tagline" id="curtain-center-tagline">
-            <div class="curtain-ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
-            <p class="curtain-quote">
-              <span class="cq-line cq-top">Turning Your Dreams</span>
-              <span class="cq-line cq-bot">Into Memorable Events</span>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-q-text"><span class="faq-num">02</span><span>What exactly do you handle as an event
+                planner?</span></span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Short answer: everything you don’t want to stress about. As an event planner in Siliguri, we take care of
+              planning, design, vendors, coordination, and execution. From the first idea to the final wrap-up, you
+              won’t have to chase ten different people to get things done.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-q-text"><span class="faq-num">03</span><span>Do you offer decoration-only
+                services?</span></span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we provide full décor services as wedding decorators — from floral installations and themed mandap
+              stage design to architectural lighting and tablescapes that feel bespoke rather than copy-paste templates.
             </p>
-            <button class="to-top" id="to-top" type="button" aria-label="Scroll to top">
-              <span class="to-top-arrow">↑</span>
-              <span class="to-top-text">Top</span>
-            </button>
           </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-q-text"><span class="faq-num">04</span><span>Can you plan an engagement or corporate event
+                on short notice?</span></span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Our experienced team can execute elegant events even with tight timelines, drawing on our
+              exclusive network of trusted hospitality venues, sound/lighting engineers, and décor craftsmen.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span class="faq-q-text"><span class="faq-num">05</span><span>Can you plan destination weddings and Bengali
+                weddings?</span></span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes — destination weddings across North Bengal, Darjeeling, Sikkim, Dooars, and Nepal are our specialty,
+              alongside deep cultural mastery of traditional Bengali weddings (including nuances like Subho Drishti) and
+              Vedic ceremonies.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;">
+        <a href="faqs.html" class="pill" style="color:#fae082;border-color:rgba(212,175,55,0.55);">
+          Explore All 15 FAQs →
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION: BLOGS & JOURNAL -->
+    <section class="blogs-section" id="blogs">
+      <div class="center-head">
+        <h2 class="section-title">Latest Stories &amp; Insights<span class="dot">.</span></h2>
+        <p class="section-sub">From The Dream Creations Journal</p>
+      </div>
+      <div class="blogs-grid">
+        <article class="blog-card">
+          <img class="blog-thumb" src="images/dc-photos/ifs07774.jpg" alt="Palace Mandap Celebration" />
+          <div class="blog-body">
+            <span class="blog-tag">Wedding Trends • 2024</span>
+            <h3 class="blog-title">Designing Royal Palace Mandaps in Siliguri</h3>
+            <p class="blog-desc">How we blend Vedic floral artistry, golden architectural arches, and ambient
+              illumination to create timeless wedding moments.</p>
+            <a class="blog-link" href="#contact">Read Story <span>→</span></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img class="blog-thumb" src="images/dc-photos/ifs07006.jpg" alt="Sunburn Concert" />
+          <div class="blog-body">
+            <span class="blog-tag">Live Production • 2024</span>
+            <h3 class="blog-title">Producing The Sunburn Music Festival</h3>
+            <p class="blog-desc">Behind the scenes of thunderous sound engineering, dynamic laser mapping, and seamless
+              crowd safety for thousands of music lovers.</p>
+            <a class="blog-link" href="#contact">Read Story <span>→</span></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img class="blog-thumb" src="images/dc-photos/dsc00280.jpg" alt="State Conclave" />
+          <div class="blog-body">
+            <span class="blog-tag">State &amp; Protocol • 2024</span>
+            <h3 class="blog-title">Protocol &amp; Precision in Government Summits</h3>
+            <p class="blog-desc">Executing high-stakes official conclaves and ceremonial state events with clockwork
+              precision and prestigious dignitary hospitality.</p>
+            <a class="blog-link" href="#contact">Read Story <span>→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 9: CTA (CONTACT / ENQUIRY FORM) -->
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div class="footer-left">
+        <div class="footer-group">
+          <p class="footer-eyebrow">DETAILS • GET IN TOUCH</p>
+          <h3>Contact us!</h3>
+          <div class="contact-channels">
+            <a class="contact-pill" href="mailto:dreamcreations511@gmail.com">
+              <span class="cp-icon" aria-hidden="true">✉</span>
+              <span class="cp-text">
+                <span class="cp-label">MAIL US</span>
+                <span class="cp-val">dreamcreations511@gmail.com</span>
+              </span>
+            </a>
+            <a class="contact-pill" href="tel:+919144191442">
+              <span class="cp-icon" aria-hidden="true">📞</span>
+              <span class="cp-text">
+                <span class="cp-label">CALL DIRECT</span>
+                <span class="cp-val">+91 91441 91442</span>
+              </span>
+            </a>
+            <a class="contact-pill cp-whatsapp" href="https://wa.me/919144191442" target="_blank" rel="noopener">
+              <span class="cp-icon" aria-hidden="true">💬</span>
+              <span class="cp-text">
+                <span class="cp-label">WHATSAPP CHAT</span>
+                <span class="cp-val">+91 91441 91442</span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-group">
+          <p class="footer-eyebrow">CONNECT &amp; STUDIO</p>
+          <div class="social-tag-row">
+            <a class="social-tag" href="https://www.instagram.com/" target="_blank" rel="noopener"
+              aria-label="Instagram">Instagram ↗</a>
+            <a class="social-tag" href="mailto:dreamcreations511@gmail.com" aria-label="Email">Email Us</a>
+            <a class="social-tag" href="https://wa.me/919144191442" target="_blank" rel="noopener"
+              aria-label="WhatsApp">WhatsApp</a>
+          </div>
+          <div class="address-card">
+            <p class="addr-tag">SILIGURI HEAD OFFICE</p>
+            <p class="addr-text">1st Floor, Manjushree Complex, Pranami Mandir Rd, Ward 40, Haidar Para, Siliguri, West
+              Bengal 734001</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <h3 class="form-title">Enquiry Form</h3>
+        <p class="form-sub">Tell us about your upcoming celebration</p>
+        <label>Name<input name="name" placeholder="Enter your full name here" required /></label>
+        <label>Phone Number<input name="phone" placeholder="+91 91441 91442" required /></label>
+        <label>Email<input name="email" type="email" placeholder="dreamcreations511@gmail.com" required /></label>
+        <label>Message<textarea name="message"
+            placeholder="Tell us your event date, location, and vision..."></textarea></label>
+        <button class="pill" type="submit">Submit Enquiry ✦</button>
+      </form>
+    </div>
+  </footer>
+
+  <!-- SECTION 10: GRAND FINALE CURTAIN CLOSER -->
+  <div class="closer" id="closer">
+    <div class="closer-sticky">
+      <div class="closer-backdrop" aria-hidden="true">
+        <p class="cb-eyebrow">ESTD 2020 • SILIGURI • NORTH BENGAL</p>
+        <p class="cb-tagline">Imagine. Plan. Celebrate.</p>
+      </div>
+      <div class="red-split" id="red-split" aria-label="Dream Creations: Turning Your Dreams Into Memorable Events"
+        aria-hidden="false">
+        <div class="half left">
+          <div class="split-lines">
+            <div class="curtain-logo-half left-half">
+              <img src="logo/dream-creations-logo.png" alt="Dream Creations" />
+            </div>
+          </div>
+        </div>
+        <div class="half right">
+          <div class="split-lines">
+            <div class="curtain-logo-half right-half">
+              <img src="logo/dream-creations-logo.png" alt="Dream Creations" />
+            </div>
+          </div>
+        </div>
+        <div class="curtain-center-tagline" id="curtain-center-tagline">
+          <div class="curtain-ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+          <p class="curtain-quote">
+            <span class="cq-line cq-top">Turning Your Dreams</span>
+            <span class="cq-line cq-bot">Into Memorable Events</span>
+          </p>
+          <button class="to-top" id="to-top" type="button" aria-label="Scroll to top">
+            <span class="to-top-arrow">↑</span>
+            <span class="to-top-text">Top</span>
+          </button>
         </div>
       </div>
     </div>
-    <script src="libs/gsap.min.js"></script>
-    <script src="libs/ScrollTrigger.min.js"></script>
-    <script src="libs/lenis.min.js"></script>
-    <script src="main.js"></script>
-  </body>
+  </div>
+  <script src="libs/gsap.min.js"></script>
+  <script src="libs/ScrollTrigger.min.js"></script>
+  <script src="libs/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
 </html>

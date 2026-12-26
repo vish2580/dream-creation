@@ -2416,6 +2416,8 @@ textarea {
   -webkit-backdrop-filter: blur(12px);
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
               border-color 0.35s ease,
               box-shadow 0.35s ease;
@@ -2482,12 +2484,66 @@ textarea {
   transform: scale(1.045);
 }
 .service-overview-card h3 {
-  font-family: "gilroy-bold", var(--sans);
-  font-size: clamp(1.15rem, 1.4vw, 1.4rem);
-  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  gap: 0.28rem;
   margin: 0 0 1rem;
-  line-height: 1.25;
+}
+.soc-title-main {
+  font-family: "gilroy-bold", var(--sans);
+  font-size: clamp(1.08rem, 1.3vw, 1.3rem);
+  color: #ffffff;
+  line-height: 1.22;
   letter-spacing: -0.01em;
+}
+.soc-title-accent {
+  font-family: "nyght-serif-medium-italic", Georgia, serif;
+  font-size: clamp(1.22rem, 1.5vw, 1.5rem);
+  font-weight: 400;
+  color: #fae082;
+  line-height: 1.15;
+  letter-spacing: 0.015em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  max-width: 100%;
+  text-shadow: 0 2px 14px rgba(212, 175, 55, 0.28);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.soc-sym {
+  font-family: "Segoe UI Symbol", "Apple Symbols", sans-serif;
+  font-style: normal;
+  font-size: 0.72em;
+  color: #d4af37;
+  line-height: 1;
+  opacity: 0.92;
+  flex-shrink: 0;
+}
+.soc-title-accent::before,
+.soc-title-accent::after {
+  content: "";
+  width: 18px;
+  height: 1px;
+  flex-shrink: 0;
+  opacity: 0.8;
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.soc-title-accent::before {
+  background: linear-gradient(90deg, transparent, #fae082);
+}
+.soc-title-accent::after {
+  background: linear-gradient(90deg, #fae082, transparent);
+}
+.service-overview-card:hover .soc-title-accent {
+  transform: scale(1.03);
+}
+.service-overview-card:hover .soc-title-accent::before,
+.service-overview-card:hover .soc-title-accent::after {
+  width: 26px;
 }
 .service-overview-card p {
   font-family: "gilroy-regular", var(--sans);
